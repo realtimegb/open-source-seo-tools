@@ -11,7 +11,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 220129,
+  "stars": 220455,
   "last_commit": "2026-12-14"
  },
  {
@@ -26,7 +26,7 @@
   "self_host": false,
   "license": "BSD-3-Clause",
   "language": "Python",
-  "stars": 65884,
+  "stars": 65897,
   "last_commit": "2026-12-03"
  },
  {
@@ -41,8 +41,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 35739,
-  "last_commit": "2026-12-13"
+  "stars": 35860,
+  "last_commit": "2026-12-14"
  },
  {
   "repo": "GoogleChrome/lighthouse",
@@ -56,7 +56,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 31366,
+  "stars": 31368,
   "last_commit": "2026-12-13"
  },
  {
@@ -71,7 +71,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 31169,
+  "stars": 31183,
   "last_commit": "2026-11-28"
  },
  {
@@ -86,7 +86,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 30566,
+  "stars": 30660,
   "last_commit": "2026-12-09"
  },
  {
@@ -101,7 +101,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "Elixir",
-  "stars": 30099,
+  "stars": 30106,
   "last_commit": "2026-12-14"
  },
  {
@@ -116,8 +116,8 @@
   "self_host": true,
   "license": "GPL-3.0",
   "language": "PHP",
-  "stars": 22099,
-  "last_commit": "2026-12-14"
+  "stars": 22098,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "allinurl/goaccess",
@@ -131,7 +131,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "C",
-  "stars": 21213,
+  "stars": 21215,
   "last_commit": "2026-12-13"
  },
  {
@@ -146,8 +146,8 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Java",
-  "stars": 14147,
-  "last_commit": "2026-12-13"
+  "stars": 14149,
+  "last_commit": "2026-12-14"
  },
  {
   "repo": "zubair-trabzada/geo-seo-claude",
@@ -161,8 +161,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 12304,
-  "last_commit": "2026-12-13"
+  "stars": 12323,
+  "last_commit": "2026-12-14"
  },
  {
   "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
@@ -176,7 +176,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 11785,
+  "stars": 11787,
   "last_commit": "2026-12-03"
  },
  {
@@ -221,7 +221,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 7677,
+  "stars": 7680,
   "last_commit": "2026-10-23"
  },
  {
@@ -236,7 +236,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 7184,
+  "stars": 7187,
   "last_commit": "2026-12-10"
  },
  {
@@ -251,8 +251,8 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Bikeshed",
-  "stars": 5149,
-  "last_commit": "2026-12-10"
+  "stars": 5152,
+  "last_commit": "2026-12-14"
  },
  {
   "repo": "nowork-studio/notfair-plugin",
@@ -267,7 +267,7 @@
   "license": "MIT",
   "language": "",
   "stars": 4405,
-  "last_commit": "2026-12-13"
+  "last_commit": "2026-12-14"
  },
  {
   "repo": "yaojingang/GEOFlow",
@@ -281,8 +281,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "PHP",
-  "stars": 4289,
-  "last_commit": "2026-12-02"
+  "stars": 4293,
+  "last_commit": "2026-12-14"
  },
  {
   "repo": "iamvishnusankar/next-sitemap",
@@ -341,7 +341,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "Jupyter Notebook",
-  "stars": 2734,
+  "stars": 2737,
   "last_commit": "2026-12-03"
  },
  {
@@ -356,7 +356,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "PHP",
-  "stars": 2621,
+  "stars": 2619,
   "last_commit": "2026-11-05"
  },
  {
@@ -371,7 +371,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 2510,
+  "stars": 2576,
   "last_commit": "2026-12-14"
  },
  {
@@ -386,7 +386,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 2213,
+  "stars": 2217,
   "last_commit": "2026-10-30"
  },
  {
@@ -402,7 +402,7 @@
   "license": "NOASSERTION",
   "language": "JavaScript",
   "stars": 2030,
-  "last_commit": "2026-12-11"
+  "last_commit": "2026-12-14"
  },
  {
   "repo": "jekyll/jekyll-seo-tag",
@@ -431,7 +431,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Go",
-  "stars": 1666,
+  "stars": 1668,
   "last_commit": "2026-11-25"
  },
  {
@@ -446,7 +446,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1512,
+  "stars": 1511,
   "last_commit": "2026-06-30"
  },
  {
@@ -476,8 +476,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1488,
-  "last_commit": "2026-12-11"
+  "stars": 1494,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "harlan-zw/nuxt-seo",
@@ -491,7 +491,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1463,
+  "stars": 1462,
   "last_commit": "2026-12-10"
  },
  {
@@ -536,7 +536,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1357,
+  "stars": 1388,
   "last_commit": "2026-12-01"
  },
  {
@@ -551,8 +551,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1294,
-  "last_commit": "2026-12-10"
+  "stars": 1296,
+  "last_commit": "2026-12-14"
  },
  {
   "repo": "seo-skills/seo-audit-skill",
@@ -566,7 +566,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1246,
+  "stars": 1252,
   "last_commit": "2026-12-11"
  },
  {
@@ -581,7 +581,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 1175,
+  "stars": 1176,
   "last_commit": "2026-12-05"
  },
  {
@@ -596,7 +596,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1142,
+  "stars": 1149,
   "last_commit": "2026-10-14"
  },
  {
@@ -611,7 +611,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 1085,
+  "stars": 1088,
   "last_commit": "2026-10-28"
  },
  {
@@ -626,8 +626,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1034,
-  "last_commit": "2026-12-04"
+  "stars": 1035,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "tigerless-labs/seo-ops",
@@ -686,8 +686,8 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "TypeScript",
-  "stars": 934,
-  "last_commit": "2026-12-14"
+  "stars": 936,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "StJudeWasHere/seonaut",
@@ -705,6 +705,21 @@
   "last_commit": "2026-10-08"
  },
  {
+  "repo": "elmohq/elmo",
+  "url": "https://github.com/elmohq/elmo",
+  "page": "https://search.tools/tools/elmo/",
+  "category": "AI search & GEO",
+  "summary": "Tracks how AI answer engines such as ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews mention, cite and describe your brand. You self-host it to benchmark competitors and find citation gaps, or use the paid hosted version.",
+  "best_for": "Brands monitoring AI search visibility",
+  "data": "unknown",
+  "install": null,
+  "self_host": true,
+  "license": "MIT",
+  "language": "TypeScript",
+  "stars": 878,
+  "last_commit": "2026-12-14"
+ },
+ {
   "repo": "ralphjsmit/laravel-seo",
   "url": "https://github.com/ralphjsmit/laravel-seo",
   "page": "https://search.tools/tools/laravel-seo/",
@@ -718,21 +733,6 @@
   "language": "PHP",
   "stars": 872,
   "last_commit": "2026-10-05"
- },
- {
-  "repo": "elmohq/elmo",
-  "url": "https://github.com/elmohq/elmo",
-  "page": "https://search.tools/tools/elmo/",
-  "category": "AI search & GEO",
-  "summary": "Tracks how AI answer engines such as ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews mention, cite and describe your brand. You self-host it to benchmark competitors and find citation gaps, or use the paid hosted version.",
-  "best_for": "Brands monitoring AI search visibility",
-  "data": "unknown",
-  "install": null,
-  "self_host": true,
-  "license": "MIT",
-  "language": "TypeScript",
-  "stars": 869,
-  "last_commit": "2026-12-11"
  },
  {
   "repo": "aigclink/geolook",
@@ -776,7 +776,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 798,
+  "stars": 797,
   "last_commit": "2026-06-17"
  },
  {
@@ -791,8 +791,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 739,
-  "last_commit": "2026-12-10"
+  "stars": 740,
+  "last_commit": "2026-12-14"
  },
  {
   "repo": "umutxyp/Seo-Promt-Master",
@@ -806,8 +806,23 @@
   "self_host": false,
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 611,
+  "stars": 609,
   "last_commit": "2026-11-21"
+ },
+ {
+  "repo": "CorgiCorner/bisibility",
+  "url": "https://github.com/CorgiCorner/bisibility",
+  "page": "https://search.tools/tools/bisibility/",
+  "category": "Rank tracking",
+  "summary": "An open-source SEO platform for tracking Google rankings, researching keywords and inspecting backlinks. You can self-host it with Docker and connect your own provider keys, and it also offers a REST API, CLI, TypeScript SDK and MCP support for agents.",
+  "best_for": "Teams wanting a self-hosted SEO dashboard",
+  "data": "unknown",
+  "install": null,
+  "self_host": true,
+  "license": "AGPL-3.0",
+  "language": "TypeScript",
+  "stars": 604,
+  "last_commit": "2026-12-13"
  },
  {
   "repo": "artiebits/svelte-seo",
@@ -821,7 +836,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 568,
+  "stars": 569,
   "last_commit": "2026-12-13"
  },
  {
@@ -911,7 +926,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 363,
+  "stars": 364,
   "last_commit": "2026-04-12"
  },
  {
@@ -926,7 +941,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 361,
+  "stars": 362,
   "last_commit": "2025-10-30"
  },
  {
@@ -941,8 +956,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 275,
-  "last_commit": "2026-12-14"
+  "stars": 276,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "gbessoni/seobuild-onpage",
@@ -986,7 +1001,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 260,
+  "stars": 258,
   "last_commit": "2025-04-14"
  },
  {
@@ -1016,8 +1031,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 229,
-  "last_commit": "2026-12-14"
+  "stars": 230,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "mverab/eGEOagents",
@@ -1151,7 +1166,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Markdown",
-  "stars": 82,
+  "stars": 85,
   "last_commit": "2026-12-03"
  },
  {
@@ -1185,6 +1200,21 @@
   "last_commit": "2025-10-10"
  },
  {
+  "repo": "serpapi/serptrail",
+  "url": "https://github.com/serpapi/serptrail",
+  "page": "https://search.tools/tools/serptrail/",
+  "category": "Rank tracking",
+  "summary": "A self-hosted rank tracker built with Ruby on Rails and SQLite that tracks Google organic positions and AI Overview citations for multiple websites, keywords and locations. Checks run on a daily, weekly, biweekly or monthly schedule through SerpApi, and historical results are kept for comparison and for questions asked through an OpenAI-powered chat assistant.",
+  "best_for": "Tracking rankings and AI Overview citations",
+  "data": "paid-api",
+  "install": null,
+  "self_host": true,
+  "license": "MIT",
+  "language": "Ruby",
+  "stars": 53,
+  "last_commit": "2026-09-28"
+ },
+ {
   "repo": "Akxan/google-seo-mcp",
   "url": "https://github.com/Akxan/google-seo-mcp",
   "page": "https://search.tools/tools/google-seo-mcp/",
@@ -1196,7 +1226,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 34,
+  "stars": 35,
   "last_commit": "2026-12-14"
  },
  {
@@ -1262,7 +1292,7 @@
  {
   "repo": "RomeoSEO/seo-skills",
   "url": "https://github.com/RomeoSEO/seo-skills",
-  "page": "https://search.tools/tools/seo-skills/",
+  "page": "https://search.tools/tools/romeoseo-seo-skills/",
   "category": "Agent skills",
   "summary": "A set of free Markdown skills that teach AI agents SEO, AEO, GEO, and parasite SEO tasks such as site audits, keyword research, briefs, and schema fixes. An install script places them in Claude Code, Codex, or other agent skill folders, and DataForSEO is optional for AI visibility tracking.",
   "best_for": "Solo SEOs using Claude Code or Codex",
@@ -1288,6 +1318,21 @@
   "language": "Python",
   "stars": 14,
   "last_commit": "2026-05-04"
+ },
+ {
+  "repo": "jakezward/seo-audit-skill",
+  "url": "https://github.com/jakezward/seo-audit-skill",
+  "page": "https://search.tools/tools/jakezward-seo-audit-skill/",
+  "category": "Crawlers & site audits",
+  "summary": "A set of 18 SEO skills for Claude, Codex, Cursor and other agents that read skills, covering site audits, Search Console quick wins, traffic drop analysis and getting cited in AI answers. The audit runs 480 checks and produces a designed report, a spreadsheet and a fix prompt, and you install the skills by pasting one prompt into your coding agent or using the skills CLI.",
+  "best_for": "People running SEO audits with AI coding agents",
+  "data": "free",
+  "install": "npx skills add jakezward/seo-audit-skill",
+  "self_host": false,
+  "license": "NOASSERTION",
+  "language": "HTML",
+  "stars": 14,
+  "last_commit": "2026-12-11"
  },
  {
   "repo": "federicodeponte/aeo-mentions-crawler",
@@ -1318,21 +1363,6 @@
   "language": "TypeScript",
   "stars": 11,
   "last_commit": "2026-12-10"
- },
- {
-  "repo": "jakezward/seo-audit-skill",
-  "url": "https://github.com/jakezward/seo-audit-skill",
-  "page": "https://search.tools/tools/jakezward-seo-audit-skill/",
-  "category": "Crawlers & site audits",
-  "summary": "A set of 18 SEO skills for Claude, Codex, Cursor and other agents that read skills, covering site audits, Search Console quick wins, traffic drop analysis and getting cited in AI answers. The audit runs 480 checks and produces a designed report, a spreadsheet and a fix prompt, and you install the skills by pasting one prompt into your coding agent or using the skills CLI.",
-  "best_for": "People running SEO audits with AI coding agents",
-  "data": "free",
-  "install": "npx skills add jakezward/seo-audit-skill",
-  "self_host": false,
-  "license": "NOASSERTION",
-  "language": "HTML",
-  "stars": 10,
-  "last_commit": "2026-12-11"
  },
  {
   "repo": "JohnWayneeee/free-seo-mcp",
@@ -1380,6 +1410,21 @@
   "last_commit": "2026-10-02"
  },
  {
+  "repo": "abhij1306/CiteLadder",
+  "url": "https://github.com/abhij1306/CiteLadder",
+  "page": "https://search.tools/tools/citeladder/",
+  "category": "AI search & GEO",
+  "summary": "Tracks which brands and pages ChatGPT, Gemini, Claude and Google AI Overviews name for buyer questions, with scheduled audits, share of voice, citations and site health crawls. You self-host it with Docker Compose using your own keys, and a built-in MCP server lets an AI assistant work with your project data.",
+  "best_for": "Teams wanting a self-hosted AI visibility tracker",
+  "data": "unknown",
+  "install": null,
+  "self_host": true,
+  "license": "AGPL-3.0",
+  "language": "TypeScript",
+  "stars": 6,
+  "last_commit": "2026-12-12"
+ },
+ {
   "repo": "samalyxx/gsc-seo-mcp",
   "url": "https://github.com/samalyxx/gsc-seo-mcp",
   "page": "https://search.tools/tools/gsc-seo-mcp/",
@@ -1393,21 +1438,6 @@
   "language": "TypeScript",
   "stars": 6,
   "last_commit": "2026-06-20"
- },
- {
-  "repo": "abhij1306/CiteLadder",
-  "url": "https://github.com/abhij1306/CiteLadder",
-  "page": "https://search.tools/tools/citeladder/",
-  "category": "AI search & GEO",
-  "summary": "Tracks which brands and pages ChatGPT, Gemini, Claude and Google AI Overviews name for buyer questions, with scheduled audits, share of voice, citations and site health crawls. You self-host it with Docker Compose using your own keys, and a built-in MCP server lets an AI assistant work with your project data.",
-  "best_for": "Teams wanting a self-hosted AI visibility tracker",
-  "data": "unknown",
-  "install": null,
-  "self_host": true,
-  "license": "AGPL-3.0",
-  "language": "TypeScript",
-  "stars": 5,
-  "last_commit": "2026-12-12"
  },
  {
   "repo": "antlio/agentimization",
@@ -1452,7 +1482,22 @@
   "license": "MIT",
   "language": "PHP",
   "stars": 4,
-  "last_commit": "2026-12-11"
+  "last_commit": "2026-12-14"
+ },
+ {
+  "repo": "CorgiCorner/bisibility-mcp",
+  "url": "https://github.com/CorgiCorner/bisibility-mcp",
+  "page": "https://search.tools/tools/bisibility-mcp/",
+  "category": "MCP servers",
+  "summary": "A Model Context Protocol server that gives AI agents access to bisibility keyword rankings, SERP history and rank checks through the bisibility REST API. It runs as a stdio server with Node.js 18 or newer and is configured with a bisibility API key and an optional base URL, which can point to a self-hosted install.",
+  "best_for": "AI agents querying bisibility rank data",
+  "data": "unknown",
+  "install": "npx -y @bisibility/mcp",
+  "self_host": false,
+  "license": "Apache-2.0",
+  "language": "TypeScript",
+  "stars": 4,
+  "last_commit": "2026-12-08"
  },
  {
   "repo": "Stackwise-digital/seo-mcp",
@@ -1513,6 +1558,21 @@
   "language": "Go",
   "stars": 3,
   "last_commit": "2026-08-21"
+ },
+ {
+  "repo": "zft9xgy/senkiu",
+  "url": "https://github.com/zft9xgy/senkiu",
+  "page": "https://search.tools/tools/senkiu/",
+  "category": "Rank tracking",
+  "summary": "A self-hosted SEO toolkit for rank tracking and site exploring, built on the DataForSEO API with per-call cost accounting. Projects are organized into markets defined by location, language and device, and each market stores full keyword position history along with SERP features such as local pack, AI Overview and People Also Ask.",
+  "best_for": "Solo SEOs running a homelab",
+  "data": "paid-api",
+  "install": null,
+  "self_host": true,
+  "license": "AGPL-3.0",
+  "language": "TypeScript",
+  "stars": 3,
+  "last_commit": "2026-08-28"
  },
  {
   "repo": "ZaneLau/traclux-probe",
