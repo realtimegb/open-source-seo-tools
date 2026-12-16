@@ -11,8 +11,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 220455,
-  "last_commit": "2026-12-14"
+  "stars": 220817,
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "scrapy/scrapy",
@@ -26,7 +26,7 @@
   "self_host": false,
   "license": "BSD-3-Clause",
   "language": "Python",
-  "stars": 65897,
+  "stars": 65904,
   "last_commit": "2026-12-03"
  },
  {
@@ -41,8 +41,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 35860,
-  "last_commit": "2026-12-14"
+  "stars": 35973,
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "GoogleChrome/lighthouse",
@@ -56,8 +56,8 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 31368,
-  "last_commit": "2026-12-13"
+  "stars": 31377,
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "assafelovic/gpt-researcher",
@@ -71,7 +71,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 31183,
+  "stars": 31195,
   "last_commit": "2026-11-28"
  },
  {
@@ -86,8 +86,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 30660,
-  "last_commit": "2026-12-09"
+  "stars": 30742,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "plausible/analytics",
@@ -101,8 +101,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "Elixir",
-  "stars": 30106,
-  "last_commit": "2026-12-14"
+  "stars": 30112,
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "matomo-org/matomo",
@@ -116,8 +116,8 @@
   "self_host": true,
   "license": "GPL-3.0",
   "language": "PHP",
-  "stars": 22098,
-  "last_commit": "2026-12-15"
+  "stars": 22100,
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "allinurl/goaccess",
@@ -131,7 +131,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "C",
-  "stars": 21215,
+  "stars": 21216,
   "last_commit": "2026-12-13"
  },
  {
@@ -146,8 +146,8 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Java",
-  "stars": 14149,
-  "last_commit": "2026-12-14"
+  "stars": 14155,
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "zubair-trabzada/geo-seo-claude",
@@ -161,8 +161,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 12323,
-  "last_commit": "2026-12-14"
+  "stars": 12341,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
@@ -176,7 +176,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 11787,
+  "stars": 12031,
   "last_commit": "2026-12-03"
  },
  {
@@ -221,7 +221,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 7680,
+  "stars": 7686,
   "last_commit": "2026-10-23"
  },
  {
@@ -236,7 +236,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 7187,
+  "stars": 7191,
   "last_commit": "2026-12-10"
  },
  {
@@ -251,8 +251,8 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Bikeshed",
-  "stars": 5152,
-  "last_commit": "2026-12-14"
+  "stars": 5153,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "nowork-studio/notfair-plugin",
@@ -266,7 +266,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 4405,
+  "stars": 4410,
   "last_commit": "2026-12-14"
  },
  {
@@ -281,7 +281,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "PHP",
-  "stars": 4293,
+  "stars": 4294,
   "last_commit": "2026-12-14"
  },
  {
@@ -311,7 +311,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 2990,
+  "stars": 2991,
   "last_commit": "2026-09-01"
  },
  {
@@ -327,7 +327,7 @@
   "license": "MIT",
   "language": "Ruby",
   "stars": 2802,
-  "last_commit": "2026-12-14"
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "AnswerDotAI/llms-txt",
@@ -371,8 +371,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 2576,
-  "last_commit": "2026-12-14"
+  "stars": 2603,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "towfiqi/serpbear",
@@ -402,7 +402,7 @@
   "license": "NOASSERTION",
   "language": "JavaScript",
   "stars": 2030,
-  "last_commit": "2026-12-14"
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "jekyll/jekyll-seo-tag",
@@ -431,7 +431,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Go",
-  "stars": 1668,
+  "stars": 1676,
   "last_commit": "2026-11-25"
  },
  {
@@ -446,7 +446,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1511,
+  "stars": 1512,
   "last_commit": "2026-06-30"
  },
  {
@@ -476,8 +476,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1494,
-  "last_commit": "2026-12-15"
+  "stars": 1501,
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "harlan-zw/nuxt-seo",
@@ -492,7 +492,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 1462,
-  "last_commit": "2026-12-10"
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "jonasmerlin/astro-seo",
@@ -506,23 +506,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Astro",
-  "stars": 1429,
+  "stars": 1430,
   "last_commit": "2026-08-28"
- },
- {
-  "repo": "onvoyage-ai/gtm-engineer-skills",
-  "url": "https://github.com/onvoyage-ai/gtm-engineer-skills",
-  "page": "https://search.tools/tools/gtm-engineer-skills/",
-  "category": "Agent skills",
-  "summary": "Set of agent skills that each produce a go-to-market artifact, such as a brand DNA doc, keyword and GEO prompt clusters, content plans, charts, AEO audits or backlink plans. The skills run as a pipeline where each stage's output files feed the next.",
-  "best_for": "Teams improving AEO and GEO scores",
-  "data": "unknown",
-  "install": null,
-  "self_host": false,
-  "license": "MIT",
-  "language": "HTML",
-  "stars": 1396,
-  "last_commit": "2026-10-11"
  },
  {
   "repo": "wespreadjam/openaeo",
@@ -536,8 +521,23 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1388,
+  "stars": 1412,
   "last_commit": "2026-12-01"
+ },
+ {
+  "repo": "onvoyage-ai/gtm-engineer-skills",
+  "url": "https://github.com/onvoyage-ai/gtm-engineer-skills",
+  "page": "https://search.tools/tools/gtm-engineer-skills/",
+  "category": "Agent skills",
+  "summary": "Set of agent skills that each produce a go-to-market artifact, such as a brand DNA doc, keyword and GEO prompt clusters, content plans, charts, AEO audits or backlink plans. The skills run as a pipeline where each stage's output files feed the next.",
+  "best_for": "Teams improving AEO and GEO scores",
+  "data": "unknown",
+  "install": null,
+  "self_host": false,
+  "license": "MIT",
+  "language": "HTML",
+  "stars": 1381,
+  "last_commit": "2026-10-11"
  },
  {
   "repo": "JustinBeckwith/linkinator",
@@ -566,7 +566,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1252,
+  "stars": 1255,
   "last_commit": "2026-12-11"
  },
  {
@@ -581,7 +581,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 1176,
+  "stars": 1177,
   "last_commit": "2026-12-05"
  },
  {
@@ -596,7 +596,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1149,
+  "stars": 1153,
   "last_commit": "2026-10-14"
  },
  {
@@ -611,7 +611,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 1088,
+  "stars": 1094,
   "last_commit": "2026-10-28"
  },
  {
@@ -626,7 +626,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1035,
+  "stars": 1038,
   "last_commit": "2026-12-15"
  },
  {
@@ -671,8 +671,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 965,
-  "last_commit": "2026-10-19"
+  "stars": 966,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "thedaviddias/llms-txt-hub",
@@ -686,8 +686,8 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "TypeScript",
-  "stars": 936,
-  "last_commit": "2026-12-15"
+  "stars": 937,
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "StJudeWasHere/seonaut",
@@ -701,7 +701,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Go",
-  "stars": 891,
+  "stars": 890,
   "last_commit": "2026-10-08"
  },
  {
@@ -716,8 +716,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 878,
-  "last_commit": "2026-12-14"
+  "stars": 890,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "ralphjsmit/laravel-seo",
@@ -731,7 +731,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "PHP",
-  "stars": 872,
+  "stars": 873,
   "last_commit": "2026-10-05"
  },
  {
@@ -776,7 +776,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 797,
+  "stars": 798,
   "last_commit": "2026-06-17"
  },
  {
@@ -792,7 +792,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 740,
-  "last_commit": "2026-12-14"
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "umutxyp/Seo-Promt-Master",
@@ -822,7 +822,7 @@
   "license": "AGPL-3.0",
   "language": "TypeScript",
   "stars": 604,
-  "last_commit": "2026-12-13"
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "artiebits/svelte-seo",
@@ -837,7 +837,7 @@
   "license": "MIT",
   "language": "JavaScript",
   "stars": 569,
-  "last_commit": "2026-12-13"
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "yaojingang/GEORank",
@@ -851,7 +851,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 564,
+  "stars": 565,
   "last_commit": "2026-11-11"
  },
  {
@@ -866,7 +866,7 @@
   "self_host": false,
   "license": "GPL-3.0",
   "language": "PHP",
-  "stars": 489,
+  "stars": 488,
   "last_commit": "2026-11-25"
  },
  {
@@ -881,7 +881,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 464,
+  "stars": 434,
   "last_commit": "2026-07-04"
  },
  {
@@ -957,7 +957,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 276,
-  "last_commit": "2026-12-15"
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "gbessoni/seobuild-onpage",
@@ -971,7 +971,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 268,
+  "stars": 269,
   "last_commit": "2026-12-01"
  },
  {
@@ -1076,7 +1076,7 @@
   "self_host": false,
   "license": "",
   "language": "TypeScript",
-  "stars": 151,
+  "stars": 152,
   "last_commit": "2026-12-09"
  },
  {
@@ -1151,7 +1151,7 @@
   "self_host": true,
   "license": "GPL-3.0",
   "language": "Go",
-  "stars": 112,
+  "stars": 113,
   "last_commit": "2026-07-23"
  },
  {
@@ -1227,7 +1227,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 35,
-  "last_commit": "2026-12-14"
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "SEObserver/crawlobserver",
@@ -1256,7 +1256,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 26,
+  "stars": 27,
   "last_commit": "2026-12-11"
  },
  {
@@ -1273,6 +1273,21 @@
   "language": "TypeScript",
   "stars": 24,
   "last_commit": "2026-06-06"
+ },
+ {
+  "repo": "jakezward/seo-audit-skill",
+  "url": "https://github.com/jakezward/seo-audit-skill",
+  "page": "https://search.tools/tools/jakezward-seo-audit-skill/",
+  "category": "Crawlers & site audits",
+  "summary": "A set of 18 SEO skills for Claude, Codex, Cursor and other agents that read skills, covering site audits, Search Console quick wins, traffic drop analysis and getting cited in AI answers. The audit runs 480 checks and produces a designed report, a spreadsheet and a fix prompt, and you install the skills by pasting one prompt into your coding agent or using the skills CLI.",
+  "best_for": "People running SEO audits with AI coding agents",
+  "data": "free",
+  "install": "npx skills add jakezward/seo-audit-skill",
+  "self_host": false,
+  "license": "NOASSERTION",
+  "language": "HTML",
+  "stars": 21,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "RivalSee/ai-seo-tools",
@@ -1320,21 +1335,6 @@
   "last_commit": "2026-05-04"
  },
  {
-  "repo": "jakezward/seo-audit-skill",
-  "url": "https://github.com/jakezward/seo-audit-skill",
-  "page": "https://search.tools/tools/jakezward-seo-audit-skill/",
-  "category": "Crawlers & site audits",
-  "summary": "A set of 18 SEO skills for Claude, Codex, Cursor and other agents that read skills, covering site audits, Search Console quick wins, traffic drop analysis and getting cited in AI answers. The audit runs 480 checks and produces a designed report, a spreadsheet and a fix prompt, and you install the skills by pasting one prompt into your coding agent or using the skills CLI.",
-  "best_for": "People running SEO audits with AI coding agents",
-  "data": "free",
-  "install": "npx skills add jakezward/seo-audit-skill",
-  "self_host": false,
-  "license": "NOASSERTION",
-  "language": "HTML",
-  "stars": 14,
-  "last_commit": "2026-12-11"
- },
- {
   "repo": "federicodeponte/aeo-mentions-crawler",
   "url": "https://github.com/federicodeponte/aeo-mentions-crawler",
   "page": "https://search.tools/tools/aeo-mentions-crawler/",
@@ -1362,7 +1362,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 11,
-  "last_commit": "2026-12-10"
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "JohnWayneeee/free-seo-mcp",
@@ -1391,7 +1391,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 8,
+  "stars": 7,
   "last_commit": "2026-12-09"
  },
  {
@@ -1422,7 +1422,7 @@
   "license": "AGPL-3.0",
   "language": "TypeScript",
   "stars": 6,
-  "last_commit": "2026-12-12"
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "samalyxx/gsc-seo-mcp",
