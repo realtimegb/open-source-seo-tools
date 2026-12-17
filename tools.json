@@ -11,8 +11,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 220817,
-  "last_commit": "2026-12-16"
+  "stars": 221163,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "scrapy/scrapy",
@@ -26,8 +26,8 @@
   "self_host": false,
   "license": "BSD-3-Clause",
   "language": "Python",
-  "stars": 65904,
-  "last_commit": "2026-12-03"
+  "stars": 65912,
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "AgriciDaniel/claude-seo",
@@ -41,7 +41,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 35973,
+  "stars": 36067,
   "last_commit": "2026-12-16"
  },
  {
@@ -56,8 +56,8 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 31377,
-  "last_commit": "2026-12-16"
+  "stars": 31384,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "assafelovic/gpt-researcher",
@@ -71,8 +71,8 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 31195,
-  "last_commit": "2026-11-28"
+  "stars": 31207,
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "every-app/open-seo",
@@ -86,7 +86,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 30742,
+  "stars": 30796,
   "last_commit": "2026-12-15"
  },
  {
@@ -101,8 +101,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "Elixir",
-  "stars": 30112,
-  "last_commit": "2026-12-16"
+  "stars": 30124,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "matomo-org/matomo",
@@ -116,8 +116,8 @@
   "self_host": true,
   "license": "GPL-3.0",
   "language": "PHP",
-  "stars": 22100,
-  "last_commit": "2026-12-16"
+  "stars": 22101,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "allinurl/goaccess",
@@ -146,8 +146,8 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Java",
-  "stars": 14155,
-  "last_commit": "2026-12-16"
+  "stars": 14156,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "zubair-trabzada/geo-seo-claude",
@@ -161,8 +161,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 12341,
-  "last_commit": "2026-12-15"
+  "stars": 12361,
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
@@ -176,7 +176,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 12031,
+  "stars": 12311,
   "last_commit": "2026-12-03"
  },
  {
@@ -191,7 +191,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 8549,
+  "stars": 8546,
   "last_commit": "2026-07-29"
  },
  {
@@ -206,7 +206,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 7723,
+  "stars": 7724,
   "last_commit": "2024-10-10"
  },
  {
@@ -221,7 +221,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 7686,
+  "stars": 7685,
   "last_commit": "2026-10-23"
  },
  {
@@ -237,7 +237,7 @@
   "license": "Apache-2.0",
   "language": "JavaScript",
   "stars": 7191,
-  "last_commit": "2026-12-10"
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "webmachinelearning/webmcp",
@@ -251,8 +251,8 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Bikeshed",
-  "stars": 5153,
-  "last_commit": "2026-12-15"
+  "stars": 5158,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "nowork-studio/notfair-plugin",
@@ -266,7 +266,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 4410,
+  "stars": 4415,
   "last_commit": "2026-12-14"
  },
  {
@@ -281,7 +281,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "PHP",
-  "stars": 4294,
+  "stars": 4298,
   "last_commit": "2026-12-14"
  },
  {
@@ -341,7 +341,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "Jupyter Notebook",
-  "stars": 2737,
+  "stars": 2741,
   "last_commit": "2026-12-03"
  },
  {
@@ -371,7 +371,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 2603,
+  "stars": 2617,
   "last_commit": "2026-12-15"
  },
  {
@@ -386,7 +386,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 2217,
+  "stars": 2218,
   "last_commit": "2026-10-30"
  },
  {
@@ -402,7 +402,7 @@
   "license": "NOASSERTION",
   "language": "JavaScript",
   "stars": 2030,
-  "last_commit": "2026-12-15"
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "jekyll/jekyll-seo-tag",
@@ -431,7 +431,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Go",
-  "stars": 1676,
+  "stars": 1681,
   "last_commit": "2026-11-25"
  },
  {
@@ -450,6 +450,21 @@
   "last_commit": "2026-06-30"
  },
  {
+  "repo": "Auriti-Labs/geo-optimizer-skill",
+  "url": "https://github.com/Auriti-Labs/geo-optimizer-skill",
+  "page": "https://search.tools/tools/geo-optimizer-skill/",
+  "category": "AI search & GEO",
+  "summary": "Scores a website from 0 to 100 on technical readiness for AI answer engines, covering crawler access, structured data, content and discovery, and lists what to fix. It runs from the terminal with one command, as a Python library or MCP server, and also powers the hosted audit at geoready.dev.",
+  "best_for": "Site owners checking AI crawler readiness quickly",
+  "data": "free",
+  "install": "uvx --from geo-optimizer-skill geo audit --url https://yoursite.com",
+  "self_host": false,
+  "license": "MIT",
+  "language": "Python",
+  "stars": 1509,
+  "last_commit": "2026-12-16"
+ },
+ {
   "repo": "sethblack/python-seo-analyzer",
   "url": "https://github.com/sethblack/python-seo-analyzer",
   "page": "https://search.tools/tools/python-seo-analyzer/",
@@ -465,21 +480,6 @@
   "last_commit": "2026-11-21"
  },
  {
-  "repo": "Auriti-Labs/geo-optimizer-skill",
-  "url": "https://github.com/Auriti-Labs/geo-optimizer-skill",
-  "page": "https://search.tools/tools/geo-optimizer-skill/",
-  "category": "AI search & GEO",
-  "summary": "Scores a website from 0 to 100 on technical readiness for AI answer engines, covering crawler access, structured data, content and discovery, and lists what to fix. It runs from the terminal with one command, as a Python library or MCP server, and also powers the hosted audit at geoready.dev.",
-  "best_for": "Site owners checking AI crawler readiness quickly",
-  "data": "free",
-  "install": "uvx --from geo-optimizer-skill geo audit --url https://yoursite.com",
-  "self_host": false,
-  "license": "MIT",
-  "language": "Python",
-  "stars": 1501,
-  "last_commit": "2026-12-16"
- },
- {
   "repo": "harlan-zw/nuxt-seo",
   "url": "https://github.com/harlan-zw/nuxt-seo",
   "page": "https://search.tools/tools/nuxt-seo/",
@@ -491,23 +491,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1462,
-  "last_commit": "2026-12-15"
- },
- {
-  "repo": "jonasmerlin/astro-seo",
-  "url": "https://github.com/jonasmerlin/astro-seo",
-  "page": "https://search.tools/tools/astro-seo/",
-  "category": "Framework & CMS SEO",
-  "summary": "Astro component for adding SEO-related tags such as title, description, Open Graph and Twitter tags to pages. Developers place the SEO component in the page or layout head and pass values as props, with options to extend the default meta and link tags.",
-  "best_for": "Astro developers",
-  "data": "free",
-  "install": "npm install astro-seo",
-  "self_host": false,
-  "license": "MIT",
-  "language": "Astro",
-  "stars": 1430,
-  "last_commit": "2026-08-28"
+  "stars": 1463,
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "wespreadjam/openaeo",
@@ -521,8 +506,23 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1412,
+  "stars": 1431,
   "last_commit": "2026-12-01"
+ },
+ {
+  "repo": "jonasmerlin/astro-seo",
+  "url": "https://github.com/jonasmerlin/astro-seo",
+  "page": "https://search.tools/tools/astro-seo/",
+  "category": "Framework & CMS SEO",
+  "summary": "Astro component for adding SEO-related tags such as title, description, Open Graph and Twitter tags to pages. Developers place the SEO component in the page or layout head and pass values as props, with options to extend the default meta and link tags.",
+  "best_for": "Astro developers",
+  "data": "free",
+  "install": "npm install astro-seo",
+  "self_host": false,
+  "license": "MIT",
+  "language": "Astro",
+  "stars": 1427,
+  "last_commit": "2026-08-28"
  },
  {
   "repo": "onvoyage-ai/gtm-engineer-skills",
@@ -536,7 +536,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "HTML",
-  "stars": 1381,
+  "stars": 1383,
   "last_commit": "2026-10-11"
  },
  {
@@ -552,7 +552,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 1296,
-  "last_commit": "2026-12-14"
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "seo-skills/seo-audit-skill",
@@ -566,7 +566,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1255,
+  "stars": 1259,
   "last_commit": "2026-12-11"
  },
  {
@@ -596,7 +596,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1153,
+  "stars": 1159,
   "last_commit": "2026-10-14"
  },
  {
@@ -611,7 +611,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 1094,
+  "stars": 1100,
   "last_commit": "2026-10-28"
  },
  {
@@ -626,7 +626,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1038,
+  "stars": 1042,
   "last_commit": "2026-12-15"
  },
  {
@@ -642,7 +642,7 @@
   "license": "",
   "language": "Python",
   "stars": 992,
-  "last_commit": "2026-11-06"
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "jekyll/jekyll-sitemap",
@@ -671,7 +671,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 966,
+  "stars": 968,
   "last_commit": "2026-12-15"
  },
  {
@@ -687,22 +687,7 @@
   "license": "NOASSERTION",
   "language": "TypeScript",
   "stars": 937,
-  "last_commit": "2026-12-16"
- },
- {
-  "repo": "StJudeWasHere/seonaut",
-  "url": "https://github.com/StJudeWasHere/seonaut",
-  "page": "https://search.tools/tools/seonaut/",
-  "category": "Crawlers & site audits",
-  "summary": "A web-based SEO audit tool that scans a website and reports issues such as broken links, redirect problems, missing or duplicate meta tags and incorrectly ordered headings, sorted by severity. It is built in Go with MySQL and is usually run with Docker Compose, and a hosted version is also available.",
-  "best_for": "Site owners wanting technical audit reports",
-  "data": "free",
-  "install": null,
-  "self_host": true,
-  "license": "MIT",
-  "language": "Go",
-  "stars": 890,
-  "last_commit": "2026-10-08"
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "elmohq/elmo",
@@ -716,8 +701,23 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 890,
-  "last_commit": "2026-12-15"
+  "stars": 899,
+  "last_commit": "2026-12-17"
+ },
+ {
+  "repo": "StJudeWasHere/seonaut",
+  "url": "https://github.com/StJudeWasHere/seonaut",
+  "page": "https://search.tools/tools/seonaut/",
+  "category": "Crawlers & site audits",
+  "summary": "A web-based SEO audit tool that scans a website and reports issues such as broken links, redirect problems, missing or duplicate meta tags and incorrectly ordered headings, sorted by severity. It is built in Go with MySQL and is usually run with Docker Compose, and a hosted version is also available.",
+  "best_for": "Site owners wanting technical audit reports",
+  "data": "free",
+  "install": null,
+  "self_host": true,
+  "license": "MIT",
+  "language": "Go",
+  "stars": 891,
+  "last_commit": "2026-10-08"
  },
  {
   "repo": "ralphjsmit/laravel-seo",
@@ -746,7 +746,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 851,
+  "stars": 852,
   "last_commit": "2026-08-10"
  },
  {
@@ -791,8 +791,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 740,
-  "last_commit": "2026-12-15"
+  "stars": 743,
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "umutxyp/Seo-Promt-Master",
@@ -807,7 +807,7 @@
   "license": "MIT",
   "language": "JavaScript",
   "stars": 609,
-  "last_commit": "2026-11-21"
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "CorgiCorner/bisibility",
@@ -821,8 +821,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 604,
-  "last_commit": "2026-12-15"
+  "stars": 605,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "artiebits/svelte-seo",
@@ -837,7 +837,7 @@
   "license": "MIT",
   "language": "JavaScript",
   "stars": 569,
-  "last_commit": "2026-12-15"
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "yaojingang/GEORank",
@@ -867,7 +867,7 @@
   "license": "GPL-3.0",
   "language": "PHP",
   "stars": 488,
-  "last_commit": "2026-11-25"
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "ViryaZheng/recomby-geo",
@@ -956,7 +956,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 276,
+  "stars": 277,
   "last_commit": "2026-12-16"
  },
  {
@@ -986,7 +986,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "",
-  "stars": 265,
+  "stars": 267,
   "last_commit": "2026-09-04"
  },
  {
@@ -1031,8 +1031,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 230,
-  "last_commit": "2026-12-15"
+  "stars": 233,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "mverab/eGEOagents",
@@ -1077,7 +1077,7 @@
   "license": "",
   "language": "TypeScript",
   "stars": 152,
-  "last_commit": "2026-12-09"
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "deepakness/google-ai-search-optimization",
@@ -1166,7 +1166,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Markdown",
-  "stars": 85,
+  "stars": 86,
   "last_commit": "2026-12-03"
  },
  {
@@ -1286,7 +1286,7 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "HTML",
-  "stars": 21,
+  "stars": 24,
   "last_commit": "2026-12-15"
  },
  {
@@ -1361,7 +1361,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 11,
+  "stars": 12,
   "last_commit": "2026-12-15"
  },
  {
@@ -1391,7 +1391,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 7,
+  "stars": 8,
   "last_commit": "2026-12-09"
  },
  {
@@ -1497,7 +1497,7 @@
   "license": "Apache-2.0",
   "language": "TypeScript",
   "stars": 4,
-  "last_commit": "2026-12-08"
+  "last_commit": "2026-12-16"
  },
  {
   "repo": "Stackwise-digital/seo-mcp",
