@@ -11,7 +11,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 221163,
+  "stars": 221481,
   "last_commit": "2026-12-17"
  },
  {
@@ -26,7 +26,7 @@
   "self_host": false,
   "license": "BSD-3-Clause",
   "language": "Python",
-  "stars": 65912,
+  "stars": 65928,
   "last_commit": "2026-12-16"
  },
  {
@@ -41,7 +41,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 36067,
+  "stars": 36150,
   "last_commit": "2026-12-16"
  },
  {
@@ -56,8 +56,8 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 31384,
-  "last_commit": "2026-12-17"
+  "stars": 31390,
+  "last_commit": "2026-12-18"
  },
  {
   "repo": "assafelovic/gpt-researcher",
@@ -71,7 +71,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 31207,
+  "stars": 31221,
   "last_commit": "2026-12-16"
  },
  {
@@ -86,7 +86,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 30796,
+  "stars": 30873,
   "last_commit": "2026-12-15"
  },
  {
@@ -101,8 +101,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "Elixir",
-  "stars": 30124,
-  "last_commit": "2026-12-17"
+  "stars": 30138,
+  "last_commit": "2026-12-18"
  },
  {
   "repo": "matomo-org/matomo",
@@ -116,8 +116,8 @@
   "self_host": true,
   "license": "GPL-3.0",
   "language": "PHP",
-  "stars": 22101,
-  "last_commit": "2026-12-17"
+  "stars": 22102,
+  "last_commit": "2026-12-18"
  },
  {
   "repo": "allinurl/goaccess",
@@ -131,8 +131,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "C",
-  "stars": 21216,
-  "last_commit": "2026-12-13"
+  "stars": 21217,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "opensearch-project/OpenSearch",
@@ -146,23 +146,8 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Java",
-  "stars": 14156,
-  "last_commit": "2026-12-17"
- },
- {
-  "repo": "zubair-trabzada/geo-seo-claude",
-  "url": "https://github.com/zubair-trabzada/geo-seo-claude",
-  "page": "https://search.tools/tools/geo-seo-claude/",
-  "category": "Agent skills",
-  "summary": "Claude Code skill focused on optimizing websites for AI search engines such as ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews, while covering traditional SEO basics. It scores citability, analyzes AI crawler access, brand authority and schema markup, and produces PDF reports.",
-  "best_for": "Site owners targeting AI search visibility",
-  "data": "free",
-  "install": "curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/geo-seo-claude/main/install.sh | bash",
-  "self_host": false,
-  "license": "MIT",
-  "language": "Python",
-  "stars": 12361,
-  "last_commit": "2026-12-16"
+  "stars": 14158,
+  "last_commit": "2026-12-18"
  },
  {
   "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
@@ -176,8 +161,23 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 12311,
+  "stars": 12468,
   "last_commit": "2026-12-03"
+ },
+ {
+  "repo": "zubair-trabzada/geo-seo-claude",
+  "url": "https://github.com/zubair-trabzada/geo-seo-claude",
+  "page": "https://search.tools/tools/geo-seo-claude/",
+  "category": "Agent skills",
+  "summary": "Claude Code skill focused on optimizing websites for AI search engines such as ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews, while covering traditional SEO basics. It scores citability, analyzes AI crawler access, brand authority and schema markup, and produces PDF reports.",
+  "best_for": "Site owners targeting AI search visibility",
+  "data": "free",
+  "install": "curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/geo-seo-claude/main/install.sh | bash",
+  "self_host": false,
+  "license": "MIT",
+  "language": "Python",
+  "stars": 12375,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "garmeeh/next-seo",
@@ -206,7 +206,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 7724,
+  "stars": 7725,
   "last_commit": "2024-10-10"
  },
  {
@@ -221,7 +221,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 7685,
+  "stars": 7687,
   "last_commit": "2026-10-23"
  },
  {
@@ -236,8 +236,8 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 7191,
-  "last_commit": "2026-12-16"
+  "stars": 7192,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "webmachinelearning/webmcp",
@@ -251,7 +251,7 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Bikeshed",
-  "stars": 5158,
+  "stars": 5164,
   "last_commit": "2026-12-17"
  },
  {
@@ -266,7 +266,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 4415,
+  "stars": 4418,
   "last_commit": "2026-12-14"
  },
  {
@@ -281,7 +281,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "PHP",
-  "stars": 4298,
+  "stars": 4306,
   "last_commit": "2026-12-14"
  },
  {
@@ -311,7 +311,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 2991,
+  "stars": 2992,
   "last_commit": "2026-09-01"
  },
  {
@@ -326,7 +326,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Ruby",
-  "stars": 2802,
+  "stars": 2803,
   "last_commit": "2026-12-16"
  },
  {
@@ -341,23 +341,8 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "Jupyter Notebook",
-  "stars": 2741,
+  "stars": 2744,
   "last_commit": "2026-12-03"
- },
- {
-  "repo": "spatie/laravel-sitemap",
-  "url": "https://github.com/spatie/laravel-sitemap",
-  "page": "https://search.tools/tools/laravel-sitemap/",
-  "category": "Indexing & sitemaps",
-  "summary": "A Laravel package that builds XML sitemaps by crawling your whole site, so you don't have to add URLs by hand. You can also build a sitemap manually in PHP code, or crawl first and then add extra links before writing it to a file.",
-  "best_for": "Laravel and PHP developers",
-  "data": "free",
-  "install": null,
-  "self_host": false,
-  "license": "MIT",
-  "language": "PHP",
-  "stars": 2619,
-  "last_commit": "2026-11-05"
  },
  {
   "repo": "Illyism/seo-skills",
@@ -371,8 +356,23 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 2617,
+  "stars": 2625,
   "last_commit": "2026-12-15"
+ },
+ {
+  "repo": "spatie/laravel-sitemap",
+  "url": "https://github.com/spatie/laravel-sitemap",
+  "page": "https://search.tools/tools/laravel-sitemap/",
+  "category": "Indexing & sitemaps",
+  "summary": "A Laravel package that builds XML sitemaps by crawling your whole site, so you don't have to add URLs by hand. You can also build a sitemap manually in PHP code, or crawl first and then add extra links before writing it to a file.",
+  "best_for": "Laravel and PHP developers",
+  "data": "free",
+  "install": null,
+  "self_host": false,
+  "license": "MIT",
+  "language": "PHP",
+  "stars": 2618,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "towfiqi/serpbear",
@@ -402,7 +402,7 @@
   "license": "NOASSERTION",
   "language": "JavaScript",
   "stars": 2030,
-  "last_commit": "2026-12-16"
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "jekyll/jekyll-seo-tag",
@@ -431,8 +431,38 @@
   "self_host": true,
   "license": "MIT",
   "language": "Go",
-  "stars": 1681,
+  "stars": 1685,
   "last_commit": "2026-11-25"
+ },
+ {
+  "repo": "wespreadjam/openaeo",
+  "url": "https://github.com/wespreadjam/openaeo",
+  "page": "https://search.tools/tools/openaeo/",
+  "category": "AI search & GEO",
+  "summary": "Provides a coding-agent skill that runs an answer engine optimization (AEO) audit, checking how ChatGPT, Claude, Gemini, Perplexity, Copilot and Google AI recommend your product and producing a ranked fix list. The agent builds buyer prompts, runs them through Claude, gives you a paste pack for the other assistants, scores mentions, citations and share of voice, and checks AI claims against your live site, with a knowledge base of methods and case studies included.",
+  "best_for": "Founders auditing visibility in AI assistants",
+  "data": "free",
+  "install": null,
+  "self_host": false,
+  "license": "MIT",
+  "language": "Python",
+  "stars": 1523,
+  "last_commit": "2026-12-01"
+ },
+ {
+  "repo": "Auriti-Labs/geo-optimizer-skill",
+  "url": "https://github.com/Auriti-Labs/geo-optimizer-skill",
+  "page": "https://search.tools/tools/geo-optimizer-skill/",
+  "category": "AI search & GEO",
+  "summary": "Scores a website from 0 to 100 on technical readiness for AI answer engines, covering crawler access, structured data, content and discovery, and lists what to fix. It runs from the terminal with one command, as a Python library or MCP server, and also powers the hosted audit at geoready.dev.",
+  "best_for": "Site owners checking AI crawler readiness quickly",
+  "data": "free",
+  "install": "uvx --from geo-optimizer-skill geo audit --url https://yoursite.com",
+  "self_host": false,
+  "license": "MIT",
+  "language": "Python",
+  "stars": 1514,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "eliasdabbas/advertools",
@@ -448,21 +478,6 @@
   "language": "Python",
   "stars": 1512,
   "last_commit": "2026-06-30"
- },
- {
-  "repo": "Auriti-Labs/geo-optimizer-skill",
-  "url": "https://github.com/Auriti-Labs/geo-optimizer-skill",
-  "page": "https://search.tools/tools/geo-optimizer-skill/",
-  "category": "AI search & GEO",
-  "summary": "Scores a website from 0 to 100 on technical readiness for AI answer engines, covering crawler access, structured data, content and discovery, and lists what to fix. It runs from the terminal with one command, as a Python library or MCP server, and also powers the hosted audit at geoready.dev.",
-  "best_for": "Site owners checking AI crawler readiness quickly",
-  "data": "free",
-  "install": "uvx --from geo-optimizer-skill geo audit --url https://yoursite.com",
-  "self_host": false,
-  "license": "MIT",
-  "language": "Python",
-  "stars": 1509,
-  "last_commit": "2026-12-16"
  },
  {
   "repo": "sethblack/python-seo-analyzer",
@@ -495,21 +510,6 @@
   "last_commit": "2026-12-16"
  },
  {
-  "repo": "wespreadjam/openaeo",
-  "url": "https://github.com/wespreadjam/openaeo",
-  "page": "https://search.tools/tools/openaeo/",
-  "category": "AI search & GEO",
-  "summary": "Provides a coding-agent skill that runs an answer engine optimization (AEO) audit, checking how ChatGPT, Claude, Gemini, Perplexity, Copilot and Google AI recommend your product and producing a ranked fix list. The agent builds buyer prompts, runs them through Claude, gives you a paste pack for the other assistants, scores mentions, citations and share of voice, and checks AI claims against your live site, with a knowledge base of methods and case studies included.",
-  "best_for": "Founders auditing visibility in AI assistants",
-  "data": "free",
-  "install": null,
-  "self_host": false,
-  "license": "MIT",
-  "language": "Python",
-  "stars": 1431,
-  "last_commit": "2026-12-01"
- },
- {
   "repo": "jonasmerlin/astro-seo",
   "url": "https://github.com/jonasmerlin/astro-seo",
   "page": "https://search.tools/tools/astro-seo/",
@@ -536,7 +536,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "HTML",
-  "stars": 1383,
+  "stars": 1384,
   "last_commit": "2026-10-11"
  },
  {
@@ -551,8 +551,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1296,
-  "last_commit": "2026-12-16"
+  "stars": 1297,
+  "last_commit": "2026-12-18"
  },
  {
   "repo": "seo-skills/seo-audit-skill",
@@ -566,7 +566,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1259,
+  "stars": 1263,
   "last_commit": "2026-12-11"
  },
  {
@@ -581,7 +581,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 1177,
+  "stars": 1181,
   "last_commit": "2026-12-05"
  },
  {
@@ -596,7 +596,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1159,
+  "stars": 1162,
   "last_commit": "2026-10-14"
  },
  {
@@ -611,7 +611,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 1100,
+  "stars": 1102,
   "last_commit": "2026-10-28"
  },
  {
@@ -671,7 +671,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 968,
+  "stars": 969,
   "last_commit": "2026-12-15"
  },
  {
@@ -686,8 +686,8 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "TypeScript",
-  "stars": 937,
-  "last_commit": "2026-12-17"
+  "stars": 938,
+  "last_commit": "2026-12-18"
  },
  {
   "repo": "elmohq/elmo",
@@ -701,7 +701,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 899,
+  "stars": 907,
   "last_commit": "2026-12-17"
  },
  {
@@ -746,7 +746,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 852,
+  "stars": 853,
   "last_commit": "2026-08-10"
  },
  {
@@ -791,8 +791,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 743,
-  "last_commit": "2026-12-16"
+  "stars": 744,
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "umutxyp/Seo-Promt-Master",
@@ -821,7 +821,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 605,
+  "stars": 606,
   "last_commit": "2026-12-17"
  },
  {
@@ -957,7 +957,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 277,
-  "last_commit": "2026-12-16"
+  "last_commit": "2026-12-18"
  },
  {
   "repo": "gbessoni/seobuild-onpage",
@@ -986,7 +986,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "",
-  "stars": 267,
+  "stars": 269,
   "last_commit": "2026-09-04"
  },
  {
@@ -1001,7 +1001,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 258,
+  "stars": 259,
   "last_commit": "2025-04-14"
  },
  {
@@ -1032,7 +1032,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 233,
-  "last_commit": "2026-12-17"
+  "last_commit": "2026-12-18"
  },
  {
   "repo": "mverab/eGEOagents",
@@ -1047,7 +1047,7 @@
   "license": "MIT",
   "language": "Python",
   "stars": 224,
-  "last_commit": "2026-12-08"
+  "last_commit": "2026-12-18"
  },
  {
   "repo": "serpapi/clauneck",
@@ -1226,7 +1226,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 35,
+  "stars": 36,
   "last_commit": "2026-12-16"
  },
  {
@@ -1260,6 +1260,21 @@
   "last_commit": "2026-12-11"
  },
  {
+  "repo": "jakezward/seo-audit-skill",
+  "url": "https://github.com/jakezward/seo-audit-skill",
+  "page": "https://search.tools/tools/jakezward-seo-audit-skill/",
+  "category": "Crawlers & site audits",
+  "summary": "A set of 18 SEO skills for Claude, Codex, Cursor and other agents that read skills, covering site audits, Search Console quick wins, traffic drop analysis and getting cited in AI answers. The audit runs 480 checks and produces a designed report, a spreadsheet and a fix prompt, and you install the skills by pasting one prompt into your coding agent or using the skills CLI.",
+  "best_for": "People running SEO audits with AI coding agents",
+  "data": "free",
+  "install": "npx skills add jakezward/seo-audit-skill",
+  "self_host": false,
+  "license": "NOASSERTION",
+  "language": "HTML",
+  "stars": 25,
+  "last_commit": "2026-12-15"
+ },
+ {
   "repo": "khadinakbarlabs/ai-brand-monitor-mcp",
   "url": "https://github.com/khadinakbarlabs/ai-brand-monitor-mcp",
   "page": "https://search.tools/tools/ai-brand-monitor-mcp/",
@@ -1273,21 +1288,6 @@
   "language": "TypeScript",
   "stars": 24,
   "last_commit": "2026-06-06"
- },
- {
-  "repo": "jakezward/seo-audit-skill",
-  "url": "https://github.com/jakezward/seo-audit-skill",
-  "page": "https://search.tools/tools/jakezward-seo-audit-skill/",
-  "category": "Crawlers & site audits",
-  "summary": "A set of 18 SEO skills for Claude, Codex, Cursor and other agents that read skills, covering site audits, Search Console quick wins, traffic drop analysis and getting cited in AI answers. The audit runs 480 checks and produces a designed report, a spreadsheet and a fix prompt, and you install the skills by pasting one prompt into your coding agent or using the skills CLI.",
-  "best_for": "People running SEO audits with AI coding agents",
-  "data": "free",
-  "install": "npx skills add jakezward/seo-audit-skill",
-  "self_host": false,
-  "license": "NOASSERTION",
-  "language": "HTML",
-  "stars": 24,
-  "last_commit": "2026-12-15"
  },
  {
   "repo": "RivalSee/ai-seo-tools",
@@ -1542,7 +1542,7 @@
   "license": "",
   "language": "",
   "stars": 3,
-  "last_commit": "2026-11-03"
+  "last_commit": "2026-12-17"
  },
  {
   "repo": "ozhehkovski/seomcp",
