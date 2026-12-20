@@ -11,8 +11,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 221765,
-  "last_commit": "2026-12-18"
+  "stars": 222053,
+  "last_commit": "2026-12-20"
  },
  {
   "repo": "scrapy/scrapy",
@@ -26,7 +26,7 @@
   "self_host": false,
   "license": "BSD-3-Clause",
   "language": "Python",
-  "stars": 65938,
+  "stars": 65950,
   "last_commit": "2026-12-16"
  },
  {
@@ -41,7 +41,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 36240,
+  "stars": 36337,
   "last_commit": "2026-12-16"
  },
  {
@@ -56,7 +56,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 31394,
+  "stars": 31400,
   "last_commit": "2026-12-19"
  },
  {
@@ -71,8 +71,8 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 31237,
-  "last_commit": "2026-12-16"
+  "stars": 31252,
+  "last_commit": "2026-12-19"
  },
  {
   "repo": "every-app/open-seo",
@@ -86,7 +86,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 30950,
+  "stars": 31010,
   "last_commit": "2026-12-15"
  },
  {
@@ -101,7 +101,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "Elixir",
-  "stars": 30152,
+  "stars": 30171,
   "last_commit": "2026-12-18"
  },
  {
@@ -116,8 +116,8 @@
   "self_host": true,
   "license": "GPL-3.0",
   "language": "PHP",
-  "stars": 22101,
-  "last_commit": "2026-12-18"
+  "stars": 22105,
+  "last_commit": "2026-12-20"
  },
  {
   "repo": "allinurl/goaccess",
@@ -131,7 +131,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "C",
-  "stars": 21218,
+  "stars": 21220,
   "last_commit": "2026-12-19"
  },
  {
@@ -146,7 +146,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Java",
-  "stars": 14162,
+  "stars": 14169,
   "last_commit": "2026-12-18"
  },
  {
@@ -161,7 +161,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 12688,
+  "stars": 12943,
   "last_commit": "2026-12-03"
  },
  {
@@ -176,8 +176,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 12384,
-  "last_commit": "2026-12-18"
+  "stars": 12394,
+  "last_commit": "2026-12-19"
  },
  {
   "repo": "garmeeh/next-seo",
@@ -221,7 +221,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 7689,
+  "stars": 7692,
   "last_commit": "2026-10-23"
  },
  {
@@ -236,7 +236,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 7195,
+  "stars": 7196,
   "last_commit": "2026-12-17"
  },
  {
@@ -251,7 +251,7 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Bikeshed",
-  "stars": 5172,
+  "stars": 5174,
   "last_commit": "2026-12-18"
  },
  {
@@ -266,7 +266,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 4423,
+  "stars": 4426,
   "last_commit": "2026-12-14"
  },
  {
@@ -281,7 +281,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "PHP",
-  "stars": 4309,
+  "stars": 4311,
   "last_commit": "2026-12-14"
  },
  {
@@ -341,7 +341,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "Jupyter Notebook",
-  "stars": 2745,
+  "stars": 2746,
   "last_commit": "2026-12-19"
  },
  {
@@ -356,7 +356,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 2635,
+  "stars": 2641,
   "last_commit": "2026-12-15"
  },
  {
@@ -386,7 +386,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 2220,
+  "stars": 2221,
   "last_commit": "2026-10-30"
  },
  {
@@ -401,7 +401,7 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "JavaScript",
-  "stars": 2030,
+  "stars": 2031,
   "last_commit": "2026-12-18"
  },
  {
@@ -416,7 +416,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1769,
+  "stars": 1813,
   "last_commit": "2026-12-01"
  },
  {
@@ -446,7 +446,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Go",
-  "stars": 1687,
+  "stars": 1689,
   "last_commit": "2026-11-25"
  },
  {
@@ -461,7 +461,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1519,
+  "stars": 1524,
   "last_commit": "2026-12-18"
  },
  {
@@ -521,7 +521,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Astro",
-  "stars": 1428,
+  "stars": 1429,
   "last_commit": "2026-08-28"
  },
  {
@@ -536,7 +536,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "HTML",
-  "stars": 1385,
+  "stars": 1386,
   "last_commit": "2026-10-11"
  },
  {
@@ -551,7 +551,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1298,
+  "stars": 1299,
   "last_commit": "2026-12-19"
  },
  {
@@ -566,7 +566,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1267,
+  "stars": 1271,
   "last_commit": "2026-12-11"
  },
  {
@@ -581,7 +581,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 1181,
+  "stars": 1182,
   "last_commit": "2026-12-05"
  },
  {
@@ -596,7 +596,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1163,
+  "stars": 1166,
   "last_commit": "2026-10-14"
  },
  {
@@ -611,7 +611,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 1105,
+  "stars": 1107,
   "last_commit": "2026-10-28"
  },
  {
@@ -656,7 +656,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Ruby",
-  "stars": 982,
+  "stars": 981,
   "last_commit": "2024-08-08"
  },
  {
@@ -686,7 +686,7 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "TypeScript",
-  "stars": 938,
+  "stars": 939,
   "last_commit": "2026-12-19"
  },
  {
@@ -701,7 +701,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 916,
+  "stars": 924,
   "last_commit": "2026-12-19"
  },
  {
@@ -791,7 +791,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 746,
+  "stars": 747,
   "last_commit": "2026-12-17"
  },
  {
@@ -911,7 +911,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 402,
+  "stars": 403,
   "last_commit": "2026-11-05"
  },
  {
@@ -926,7 +926,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 364,
+  "stars": 365,
   "last_commit": "2026-04-12"
  },
  {
@@ -956,7 +956,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 277,
+  "stars": 278,
   "last_commit": "2026-12-18"
  },
  {
@@ -971,7 +971,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 269,
+  "stars": 271,
   "last_commit": "2026-12-01"
  },
  {
@@ -1031,8 +1031,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 234,
-  "last_commit": "2026-12-19"
+  "stars": 235,
+  "last_commit": "2026-12-20"
  },
  {
   "repo": "mverab/eGEOagents",
@@ -1061,7 +1061,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Ruby",
-  "stars": 207,
+  "stars": 208,
   "last_commit": "2024-03-19"
  },
  {
@@ -1076,7 +1076,7 @@
   "self_host": false,
   "license": "",
   "language": "TypeScript",
-  "stars": 152,
+  "stars": 153,
   "last_commit": "2026-12-17"
  },
  {
@@ -1227,7 +1227,22 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 36,
-  "last_commit": "2026-12-18"
+  "last_commit": "2026-12-19"
+ },
+ {
+  "repo": "RomeoSEO/seo-skills",
+  "url": "https://github.com/RomeoSEO/seo-skills",
+  "page": "https://search.tools/tools/romeoseo-seo-skills/",
+  "category": "Agent skills",
+  "summary": "A set of free Markdown skills that teach AI agents SEO, AEO, GEO, and parasite SEO tasks such as site audits, keyword research, briefs, and schema fixes. An install script places them in Claude Code, Codex, or other agent skill folders, and DataForSEO is optional for AI visibility tracking.",
+  "best_for": "Solo SEOs using Claude Code or Codex",
+  "data": "free",
+  "install": "git clone --depth 1 https://github.com/RomeoSEO/seo-skills.git && bash seo-skills/install.sh",
+  "self_host": false,
+  "license": "MIT",
+  "language": "Shell",
+  "stars": 29,
+  "last_commit": "2026-12-04"
  },
  {
   "repo": "SEObserver/crawlobserver",
@@ -1288,21 +1303,6 @@
   "language": "TypeScript",
   "stars": 24,
   "last_commit": "2026-06-06"
- },
- {
-  "repo": "RomeoSEO/seo-skills",
-  "url": "https://github.com/RomeoSEO/seo-skills",
-  "page": "https://search.tools/tools/romeoseo-seo-skills/",
-  "category": "Agent skills",
-  "summary": "A set of free Markdown skills that teach AI agents SEO, AEO, GEO, and parasite SEO tasks such as site audits, keyword research, briefs, and schema fixes. An install script places them in Claude Code, Codex, or other agent skill folders, and DataForSEO is optional for AI visibility tracking.",
-  "best_for": "Solo SEOs using Claude Code or Codex",
-  "data": "free",
-  "install": "git clone --depth 1 https://github.com/RomeoSEO/seo-skills.git && bash seo-skills/install.sh",
-  "self_host": false,
-  "license": "MIT",
-  "language": "Shell",
-  "stars": 22,
-  "last_commit": "2026-12-04"
  },
  {
   "repo": "RivalSee/ai-seo-tools",
@@ -1377,7 +1377,7 @@
   "license": "MIT",
   "language": "Python",
   "stars": 10,
-  "last_commit": "2026-10-24"
+  "last_commit": "2026-12-19"
  },
  {
   "repo": "Canonry/agent-readiness",
@@ -1422,7 +1422,7 @@
   "license": "AGPL-3.0",
   "language": "TypeScript",
   "stars": 6,
-  "last_commit": "2026-12-15"
+  "last_commit": "2026-12-19"
  },
  {
   "repo": "samalyxx/gsc-seo-mcp",
