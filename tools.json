@@ -11,7 +11,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 222053,
+  "stars": 222415,
   "last_commit": "2026-12-20"
  },
  {
@@ -26,7 +26,7 @@
   "self_host": false,
   "license": "BSD-3-Clause",
   "language": "Python",
-  "stars": 65950,
+  "stars": 65964,
   "last_commit": "2026-12-16"
  },
  {
@@ -41,7 +41,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 36337,
+  "stars": 36422,
   "last_commit": "2026-12-16"
  },
  {
@@ -56,7 +56,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 31400,
+  "stars": 31404,
   "last_commit": "2026-12-19"
  },
  {
@@ -71,7 +71,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 31252,
+  "stars": 31263,
   "last_commit": "2026-12-19"
  },
  {
@@ -86,7 +86,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 31010,
+  "stars": 31079,
   "last_commit": "2026-12-15"
  },
  {
@@ -101,8 +101,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "Elixir",
-  "stars": 30171,
-  "last_commit": "2026-12-18"
+  "stars": 30184,
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "matomo-org/matomo",
@@ -117,7 +117,7 @@
   "license": "GPL-3.0",
   "language": "PHP",
   "stars": 22105,
-  "last_commit": "2026-12-20"
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "allinurl/goaccess",
@@ -131,7 +131,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "C",
-  "stars": 21220,
+  "stars": 21224,
   "last_commit": "2026-12-19"
  },
  {
@@ -146,8 +146,8 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Java",
-  "stars": 14169,
-  "last_commit": "2026-12-18"
+  "stars": 14174,
+  "last_commit": "2026-12-20"
  },
  {
   "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
@@ -161,7 +161,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 12943,
+  "stars": 13077,
   "last_commit": "2026-12-03"
  },
  {
@@ -176,8 +176,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 12394,
-  "last_commit": "2026-12-19"
+  "stars": 12415,
+  "last_commit": "2026-12-20"
  },
  {
   "repo": "garmeeh/next-seo",
@@ -191,7 +191,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 8547,
+  "stars": 8546,
   "last_commit": "2026-07-29"
  },
  {
@@ -221,7 +221,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 7692,
+  "stars": 7694,
   "last_commit": "2026-10-23"
  },
  {
@@ -236,7 +236,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 7196,
+  "stars": 7197,
   "last_commit": "2026-12-17"
  },
  {
@@ -251,7 +251,7 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Bikeshed",
-  "stars": 5174,
+  "stars": 5179,
   "last_commit": "2026-12-18"
  },
  {
@@ -266,7 +266,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 4426,
+  "stars": 4428,
   "last_commit": "2026-12-14"
  },
  {
@@ -281,7 +281,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "PHP",
-  "stars": 4311,
+  "stars": 4315,
   "last_commit": "2026-12-14"
  },
  {
@@ -311,7 +311,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 2992,
+  "stars": 2994,
   "last_commit": "2026-09-01"
  },
  {
@@ -341,7 +341,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "Jupyter Notebook",
-  "stars": 2746,
+  "stars": 2748,
   "last_commit": "2026-12-19"
  },
  {
@@ -356,7 +356,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 2641,
+  "stars": 2649,
   "last_commit": "2026-12-15"
  },
  {
@@ -386,7 +386,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 2221,
+  "stars": 2222,
   "last_commit": "2026-10-30"
  },
  {
@@ -402,7 +402,7 @@
   "license": "NOASSERTION",
   "language": "JavaScript",
   "stars": 2031,
-  "last_commit": "2026-12-18"
+  "last_commit": "2026-12-20"
  },
  {
   "repo": "wespreadjam/openaeo",
@@ -416,7 +416,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1813,
+  "stars": 1832,
   "last_commit": "2026-12-01"
  },
  {
@@ -446,7 +446,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Go",
-  "stars": 1689,
+  "stars": 1693,
   "last_commit": "2026-11-25"
  },
  {
@@ -461,7 +461,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1524,
+  "stars": 1532,
   "last_commit": "2026-12-18"
  },
  {
@@ -476,7 +476,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1512,
+  "stars": 1513,
   "last_commit": "2026-06-30"
  },
  {
@@ -506,7 +506,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1463,
+  "stars": 1462,
   "last_commit": "2026-12-16"
  },
  {
@@ -536,7 +536,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "HTML",
-  "stars": 1386,
+  "stars": 1387,
   "last_commit": "2026-10-11"
  },
  {
@@ -551,7 +551,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1299,
+  "stars": 1300,
   "last_commit": "2026-12-19"
  },
  {
@@ -566,8 +566,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1271,
-  "last_commit": "2026-12-11"
+  "stars": 1276,
+  "last_commit": "2026-12-20"
  },
  {
   "repo": "PhialsBasement/LibreCrawl",
@@ -581,7 +581,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 1182,
+  "stars": 1183,
   "last_commit": "2026-12-05"
  },
  {
@@ -596,7 +596,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1166,
+  "stars": 1168,
   "last_commit": "2026-10-14"
  },
  {
@@ -611,7 +611,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 1107,
+  "stars": 1111,
   "last_commit": "2026-10-28"
  },
  {
@@ -626,7 +626,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1044,
+  "stars": 1045,
   "last_commit": "2026-12-15"
  },
  {
@@ -687,7 +687,7 @@
   "license": "NOASSERTION",
   "language": "TypeScript",
   "stars": 939,
-  "last_commit": "2026-12-19"
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "elmohq/elmo",
@@ -701,8 +701,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 924,
-  "last_commit": "2026-12-19"
+  "stars": 932,
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "StJudeWasHere/seonaut",
@@ -792,7 +792,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 747,
-  "last_commit": "2026-12-17"
+  "last_commit": "2026-12-20"
  },
  {
   "repo": "umutxyp/Seo-Promt-Master",
@@ -806,7 +806,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 609,
+  "stars": 610,
   "last_commit": "2026-12-16"
  },
  {
@@ -836,7 +836,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 570,
+  "stars": 571,
   "last_commit": "2026-12-16"
  },
  {
@@ -867,7 +867,7 @@
   "license": "GPL-3.0",
   "language": "PHP",
   "stars": 488,
-  "last_commit": "2026-12-17"
+  "last_commit": "2026-12-20"
  },
  {
   "repo": "ViryaZheng/recomby-geo",
@@ -956,8 +956,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 278,
-  "last_commit": "2026-12-18"
+  "stars": 279,
+  "last_commit": "2026-12-20"
  },
  {
   "repo": "gbessoni/seobuild-onpage",
@@ -1032,7 +1032,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 235,
-  "last_commit": "2026-12-20"
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "mverab/eGEOagents",
@@ -1136,7 +1136,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 115,
+  "stars": 116,
   "last_commit": "2026-12-06"
  },
  {
@@ -1241,7 +1241,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 29,
+  "stars": 33,
   "last_commit": "2026-12-04"
  },
  {
@@ -1331,7 +1331,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 14,
+  "stars": 15,
   "last_commit": "2026-05-04"
  },
  {
@@ -1377,7 +1377,7 @@
   "license": "MIT",
   "language": "Python",
   "stars": 10,
-  "last_commit": "2026-12-19"
+  "last_commit": "2026-12-20"
  },
  {
   "repo": "Canonry/agent-readiness",
