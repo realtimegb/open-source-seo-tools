@@ -11,8 +11,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 222415,
-  "last_commit": "2026-12-20"
+  "stars": 222813,
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "scrapy/scrapy",
@@ -26,7 +26,7 @@
   "self_host": false,
   "license": "BSD-3-Clause",
   "language": "Python",
-  "stars": 65964,
+  "stars": 65982,
   "last_commit": "2026-12-16"
  },
  {
@@ -41,7 +41,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 36422,
+  "stars": 36514,
   "last_commit": "2026-12-16"
  },
  {
@@ -56,8 +56,8 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 31404,
-  "last_commit": "2026-12-19"
+  "stars": 31408,
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "assafelovic/gpt-researcher",
@@ -71,7 +71,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 31263,
+  "stars": 31279,
   "last_commit": "2026-12-19"
  },
  {
@@ -86,8 +86,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 31079,
-  "last_commit": "2026-12-15"
+  "stars": 31138,
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "plausible/analytics",
@@ -101,8 +101,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "Elixir",
-  "stars": 30184,
-  "last_commit": "2026-12-21"
+  "stars": 30202,
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "matomo-org/matomo",
@@ -116,8 +116,8 @@
   "self_host": true,
   "license": "GPL-3.0",
   "language": "PHP",
-  "stars": 22105,
-  "last_commit": "2026-12-21"
+  "stars": 22106,
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "allinurl/goaccess",
@@ -131,7 +131,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "C",
-  "stars": 21224,
+  "stars": 21227,
   "last_commit": "2026-12-19"
  },
  {
@@ -146,8 +146,8 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Java",
-  "stars": 14174,
-  "last_commit": "2026-12-20"
+  "stars": 14177,
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
@@ -161,7 +161,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 13077,
+  "stars": 13087,
   "last_commit": "2026-12-03"
  },
  {
@@ -176,8 +176,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 12415,
-  "last_commit": "2026-12-20"
+  "stars": 12431,
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "garmeeh/next-seo",
@@ -191,7 +191,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 8546,
+  "stars": 8548,
   "last_commit": "2026-07-29"
  },
  {
@@ -206,7 +206,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 7726,
+  "stars": 7725,
   "last_commit": "2024-10-10"
  },
  {
@@ -221,7 +221,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 7694,
+  "stars": 7696,
   "last_commit": "2026-10-23"
  },
  {
@@ -251,8 +251,8 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Bikeshed",
-  "stars": 5179,
-  "last_commit": "2026-12-18"
+  "stars": 5185,
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "nowork-studio/notfair-plugin",
@@ -266,7 +266,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 4428,
+  "stars": 4430,
   "last_commit": "2026-12-14"
  },
  {
@@ -281,8 +281,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "PHP",
-  "stars": 4315,
-  "last_commit": "2026-12-14"
+  "stars": 4322,
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "iamvishnusankar/next-sitemap",
@@ -296,7 +296,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 3751,
+  "stars": 3752,
   "last_commit": "2026-05-13"
  },
  {
@@ -311,7 +311,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 2994,
+  "stars": 2995,
   "last_commit": "2026-09-01"
  },
  {
@@ -326,7 +326,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Ruby",
-  "stars": 2804,
+  "stars": 2805,
   "last_commit": "2026-12-16"
  },
  {
@@ -342,7 +342,7 @@
   "license": "Apache-2.0",
   "language": "Jupyter Notebook",
   "stars": 2748,
-  "last_commit": "2026-12-19"
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "Illyism/seo-skills",
@@ -356,7 +356,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 2649,
+  "stars": 2662,
   "last_commit": "2026-12-15"
  },
  {
@@ -371,7 +371,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "PHP",
-  "stars": 2618,
+  "stars": 2619,
   "last_commit": "2026-12-18"
  },
  {
@@ -386,7 +386,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 2222,
+  "stars": 2224,
   "last_commit": "2026-10-30"
  },
  {
@@ -401,8 +401,8 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "JavaScript",
-  "stars": 2031,
-  "last_commit": "2026-12-20"
+  "stars": 2036,
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "wespreadjam/openaeo",
@@ -416,7 +416,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1832,
+  "stars": 1852,
   "last_commit": "2026-12-01"
  },
  {
@@ -431,7 +431,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Ruby",
-  "stars": 1732,
+  "stars": 1733,
   "last_commit": "2026-09-29"
  },
  {
@@ -446,7 +446,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Go",
-  "stars": 1693,
+  "stars": 1695,
   "last_commit": "2026-11-25"
  },
  {
@@ -461,8 +461,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1532,
-  "last_commit": "2026-12-18"
+  "stars": 1535,
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "eliasdabbas/advertools",
@@ -476,7 +476,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1513,
+  "stars": 1515,
   "last_commit": "2026-06-30"
  },
  {
@@ -491,7 +491,7 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Python",
-  "stars": 1503,
+  "stars": 1504,
   "last_commit": "2026-11-21"
  },
  {
@@ -536,7 +536,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "HTML",
-  "stars": 1387,
+  "stars": 1390,
   "last_commit": "2026-10-11"
  },
  {
@@ -551,7 +551,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1300,
+  "stars": 1302,
   "last_commit": "2026-12-19"
  },
  {
@@ -566,7 +566,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1276,
+  "stars": 1279,
   "last_commit": "2026-12-20"
  },
  {
@@ -581,7 +581,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 1183,
+  "stars": 1182,
   "last_commit": "2026-12-05"
  },
  {
@@ -596,7 +596,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1168,
+  "stars": 1169,
   "last_commit": "2026-10-14"
  },
  {
@@ -611,7 +611,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 1111,
+  "stars": 1117,
   "last_commit": "2026-10-28"
  },
  {
@@ -626,7 +626,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1045,
+  "stars": 1047,
   "last_commit": "2026-12-15"
  },
  {
@@ -671,8 +671,23 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 970,
+  "stars": 969,
   "last_commit": "2026-12-15"
+ },
+ {
+  "repo": "elmohq/elmo",
+  "url": "https://github.com/elmohq/elmo",
+  "page": "https://search.tools/tools/elmo/",
+  "category": "AI search & GEO",
+  "summary": "Tracks how AI answer engines such as ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews mention, cite and describe your brand. You self-host it to benchmark competitors and find citation gaps, or use the paid hosted version.",
+  "best_for": "Brands monitoring AI search visibility",
+  "data": "unknown",
+  "install": null,
+  "self_host": true,
+  "license": "MIT",
+  "language": "TypeScript",
+  "stars": 940,
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "thedaviddias/llms-txt-hub",
@@ -687,22 +702,7 @@
   "license": "NOASSERTION",
   "language": "TypeScript",
   "stars": 939,
-  "last_commit": "2026-12-21"
- },
- {
-  "repo": "elmohq/elmo",
-  "url": "https://github.com/elmohq/elmo",
-  "page": "https://search.tools/tools/elmo/",
-  "category": "AI search & GEO",
-  "summary": "Tracks how AI answer engines such as ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews mention, cite and describe your brand. You self-host it to benchmark competitors and find citation gaps, or use the paid hosted version.",
-  "best_for": "Brands monitoring AI search visibility",
-  "data": "unknown",
-  "install": null,
-  "self_host": true,
-  "license": "MIT",
-  "language": "TypeScript",
-  "stars": 932,
-  "last_commit": "2026-12-21"
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "StJudeWasHere/seonaut",
@@ -716,7 +716,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Go",
-  "stars": 891,
+  "stars": 894,
   "last_commit": "2026-10-08"
  },
  {
@@ -746,7 +746,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 853,
+  "stars": 854,
   "last_commit": "2026-08-10"
  },
  {
@@ -761,8 +761,8 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 829,
-  "last_commit": "2026-12-13"
+  "stars": 831,
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "JeffLi1993/seo-audit-skill",
@@ -791,7 +791,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 747,
+  "stars": 750,
   "last_commit": "2026-12-20"
  },
  {
@@ -806,7 +806,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 610,
+  "stars": 611,
   "last_commit": "2026-12-16"
  },
  {
@@ -821,8 +821,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 607,
-  "last_commit": "2026-12-19"
+  "stars": 608,
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "artiebits/svelte-seo",
@@ -866,7 +866,7 @@
   "self_host": false,
   "license": "GPL-3.0",
   "language": "PHP",
-  "stars": 488,
+  "stars": 489,
   "last_commit": "2026-12-20"
  },
  {
@@ -956,8 +956,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 279,
-  "last_commit": "2026-12-20"
+  "stars": 281,
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "gbessoni/seobuild-onpage",
@@ -1014,10 +1014,10 @@
   "data": "unknown",
   "install": null,
   "self_host": false,
-  "license": "MIT",
+  "license": "NOASSERTION",
   "language": "Python",
   "stars": 242,
-  "last_commit": "2026-06-14"
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "Canonry/canonry",
@@ -1032,7 +1032,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 235,
-  "last_commit": "2026-12-21"
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "mverab/eGEOagents",
@@ -1047,7 +1047,7 @@
   "license": "MIT",
   "language": "Python",
   "stars": 224,
-  "last_commit": "2026-12-18"
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "serpapi/clauneck",
@@ -1076,7 +1076,7 @@
   "self_host": false,
   "license": "",
   "language": "TypeScript",
-  "stars": 153,
+  "stars": 154,
   "last_commit": "2026-12-17"
  },
  {
@@ -1215,6 +1215,21 @@
   "last_commit": "2026-09-28"
  },
  {
+  "repo": "RomeoSEO/seo-skills",
+  "url": "https://github.com/RomeoSEO/seo-skills",
+  "page": "https://search.tools/tools/romeoseo-seo-skills/",
+  "category": "Agent skills",
+  "summary": "A set of free Markdown skills that teach AI agents SEO, AEO, GEO, and parasite SEO tasks such as site audits, keyword research, briefs, and schema fixes. An install script places them in Claude Code, Codex, or other agent skill folders, and DataForSEO is optional for AI visibility tracking.",
+  "best_for": "Solo SEOs using Claude Code or Codex",
+  "data": "free",
+  "install": "git clone --depth 1 https://github.com/RomeoSEO/seo-skills.git && bash seo-skills/install.sh",
+  "self_host": false,
+  "license": "MIT",
+  "language": "Shell",
+  "stars": 36,
+  "last_commit": "2026-12-04"
+ },
+ {
   "repo": "Akxan/google-seo-mcp",
   "url": "https://github.com/Akxan/google-seo-mcp",
   "page": "https://search.tools/tools/google-seo-mcp/",
@@ -1227,22 +1242,22 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 36,
-  "last_commit": "2026-12-19"
+  "last_commit": "2026-12-21"
  },
  {
-  "repo": "RomeoSEO/seo-skills",
-  "url": "https://github.com/RomeoSEO/seo-skills",
-  "page": "https://search.tools/tools/romeoseo-seo-skills/",
-  "category": "Agent skills",
-  "summary": "A set of free Markdown skills that teach AI agents SEO, AEO, GEO, and parasite SEO tasks such as site audits, keyword research, briefs, and schema fixes. An install script places them in Claude Code, Codex, or other agent skill folders, and DataForSEO is optional for AI visibility tracking.",
-  "best_for": "Solo SEOs using Claude Code or Codex",
+  "repo": "jakezward/seo-audit-skill",
+  "url": "https://github.com/jakezward/seo-audit-skill",
+  "page": "https://search.tools/tools/jakezward-seo-audit-skill/",
+  "category": "Crawlers & site audits",
+  "summary": "A set of 18 SEO skills for Claude, Codex, Cursor and other agents that read skills, covering site audits, Search Console quick wins, traffic drop analysis and getting cited in AI answers. The audit runs 480 checks and produces a designed report, a spreadsheet and a fix prompt, and you install the skills by pasting one prompt into your coding agent or using the skills CLI.",
+  "best_for": "People running SEO audits with AI coding agents",
   "data": "free",
-  "install": "git clone --depth 1 https://github.com/RomeoSEO/seo-skills.git && bash seo-skills/install.sh",
+  "install": "npx skills add jakezward/seo-audit-skill",
   "self_host": false,
-  "license": "MIT",
-  "language": "Shell",
-  "stars": 33,
-  "last_commit": "2026-12-04"
+  "license": "NOASSERTION",
+  "language": "HTML",
+  "stars": 29,
+  "last_commit": "2026-12-15"
  },
  {
   "repo": "SEObserver/crawlobserver",
@@ -1258,21 +1273,6 @@
   "language": "Go",
   "stars": 28,
   "last_commit": "2026-09-17"
- },
- {
-  "repo": "jakezward/seo-audit-skill",
-  "url": "https://github.com/jakezward/seo-audit-skill",
-  "page": "https://search.tools/tools/jakezward-seo-audit-skill/",
-  "category": "Crawlers & site audits",
-  "summary": "A set of 18 SEO skills for Claude, Codex, Cursor and other agents that read skills, covering site audits, Search Console quick wins, traffic drop analysis and getting cited in AI answers. The audit runs 480 checks and produces a designed report, a spreadsheet and a fix prompt, and you install the skills by pasting one prompt into your coding agent or using the skills CLI.",
-  "best_for": "People running SEO audits with AI coding agents",
-  "data": "free",
-  "install": "npx skills add jakezward/seo-audit-skill",
-  "self_host": false,
-  "license": "NOASSERTION",
-  "language": "HTML",
-  "stars": 28,
-  "last_commit": "2026-12-15"
  },
  {
   "repo": "izzipizzy/gsc-hub",
@@ -1376,7 +1376,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 10,
+  "stars": 11,
   "last_commit": "2026-12-20"
  },
  {
@@ -1482,7 +1482,7 @@
   "license": "MIT",
   "language": "PHP",
   "stars": 4,
-  "last_commit": "2026-12-14"
+  "last_commit": "2026-12-21"
  },
  {
   "repo": "CorgiCorner/bisibility-mcp",
