@@ -11,7 +11,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 222813,
+  "stars": 223195,
   "last_commit": "2026-12-22"
  },
  {
@@ -26,8 +26,8 @@
   "self_host": false,
   "license": "BSD-3-Clause",
   "language": "Python",
-  "stars": 65982,
-  "last_commit": "2026-12-16"
+  "stars": 65997,
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "AgriciDaniel/claude-seo",
@@ -41,8 +41,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 36514,
-  "last_commit": "2026-12-16"
+  "stars": 36632,
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "GoogleChrome/lighthouse",
@@ -56,8 +56,8 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 31408,
-  "last_commit": "2026-12-22"
+  "stars": 31416,
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "assafelovic/gpt-researcher",
@@ -71,7 +71,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 31279,
+  "stars": 31293,
   "last_commit": "2026-12-19"
  },
  {
@@ -86,7 +86,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 31138,
+  "stars": 31196,
   "last_commit": "2026-12-21"
  },
  {
@@ -101,8 +101,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "Elixir",
-  "stars": 30202,
-  "last_commit": "2026-12-22"
+  "stars": 30217,
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "matomo-org/matomo",
@@ -116,8 +116,8 @@
   "self_host": true,
   "license": "GPL-3.0",
   "language": "PHP",
-  "stars": 22106,
-  "last_commit": "2026-12-22"
+  "stars": 22113,
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "allinurl/goaccess",
@@ -131,7 +131,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "C",
-  "stars": 21227,
+  "stars": 21228,
   "last_commit": "2026-12-19"
  },
  {
@@ -146,8 +146,8 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Java",
-  "stars": 14177,
-  "last_commit": "2026-12-21"
+  "stars": 14183,
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
@@ -161,7 +161,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 13087,
+  "stars": 13101,
   "last_commit": "2026-12-03"
  },
  {
@@ -176,8 +176,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 12431,
-  "last_commit": "2026-12-21"
+  "stars": 12450,
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "garmeeh/next-seo",
@@ -206,7 +206,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 7725,
+  "stars": 7724,
   "last_commit": "2024-10-10"
  },
  {
@@ -221,7 +221,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 7696,
+  "stars": 7698,
   "last_commit": "2026-10-23"
  },
  {
@@ -237,7 +237,7 @@
   "license": "Apache-2.0",
   "language": "JavaScript",
   "stars": 7197,
-  "last_commit": "2026-12-17"
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "webmachinelearning/webmcp",
@@ -251,8 +251,8 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Bikeshed",
-  "stars": 5185,
-  "last_commit": "2026-12-21"
+  "stars": 5187,
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "nowork-studio/notfair-plugin",
@@ -266,7 +266,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 4430,
+  "stars": 4433,
   "last_commit": "2026-12-14"
  },
  {
@@ -281,8 +281,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "PHP",
-  "stars": 4322,
-  "last_commit": "2026-12-22"
+  "stars": 4343,
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "iamvishnusankar/next-sitemap",
@@ -311,7 +311,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 2995,
+  "stars": 2996,
   "last_commit": "2026-09-01"
  },
  {
@@ -341,7 +341,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "Jupyter Notebook",
-  "stars": 2748,
+  "stars": 2749,
   "last_commit": "2026-12-21"
  },
  {
@@ -356,7 +356,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 2662,
+  "stars": 2675,
   "last_commit": "2026-12-15"
  },
  {
@@ -371,7 +371,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "PHP",
-  "stars": 2619,
+  "stars": 2620,
   "last_commit": "2026-12-18"
  },
  {
@@ -386,7 +386,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 2224,
+  "stars": 2230,
   "last_commit": "2026-10-30"
  },
  {
@@ -401,8 +401,8 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "JavaScript",
-  "stars": 2036,
-  "last_commit": "2026-12-21"
+  "stars": 2037,
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "wespreadjam/openaeo",
@@ -416,7 +416,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1852,
+  "stars": 1874,
   "last_commit": "2026-12-01"
  },
  {
@@ -446,7 +446,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Go",
-  "stars": 1695,
+  "stars": 1698,
   "last_commit": "2026-11-25"
  },
  {
@@ -461,7 +461,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1535,
+  "stars": 1537,
   "last_commit": "2026-12-21"
  },
  {
@@ -506,7 +506,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1462,
+  "stars": 1464,
   "last_commit": "2026-12-16"
  },
  {
@@ -552,7 +552,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 1302,
-  "last_commit": "2026-12-19"
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "seo-skills/seo-audit-skill",
@@ -566,7 +566,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1279,
+  "stars": 1284,
   "last_commit": "2026-12-20"
  },
  {
@@ -581,7 +581,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 1182,
+  "stars": 1183,
   "last_commit": "2026-12-05"
  },
  {
@@ -596,7 +596,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1169,
+  "stars": 1183,
   "last_commit": "2026-10-14"
  },
  {
@@ -611,7 +611,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 1117,
+  "stars": 1115,
   "last_commit": "2026-10-28"
  },
  {
@@ -626,7 +626,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1047,
+  "stars": 1049,
   "last_commit": "2026-12-15"
  },
  {
@@ -671,7 +671,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 969,
+  "stars": 971,
   "last_commit": "2026-12-15"
  },
  {
@@ -686,8 +686,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 940,
-  "last_commit": "2026-12-22"
+  "stars": 946,
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "thedaviddias/llms-txt-hub",
@@ -702,7 +702,7 @@
   "license": "NOASSERTION",
   "language": "TypeScript",
   "stars": 939,
-  "last_commit": "2026-12-22"
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "StJudeWasHere/seonaut",
@@ -716,7 +716,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Go",
-  "stars": 894,
+  "stars": 897,
   "last_commit": "2026-10-08"
  },
  {
@@ -746,7 +746,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 854,
+  "stars": 855,
   "last_commit": "2026-08-10"
  },
  {
@@ -762,7 +762,7 @@
   "license": "Apache-2.0",
   "language": "Python",
   "stars": 831,
-  "last_commit": "2026-12-21"
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "JeffLi1993/seo-audit-skill",
@@ -776,7 +776,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 798,
+  "stars": 797,
   "last_commit": "2026-06-17"
  },
  {
@@ -791,8 +791,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 750,
-  "last_commit": "2026-12-20"
+  "stars": 752,
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "umutxyp/Seo-Promt-Master",
@@ -837,7 +837,7 @@
   "license": "MIT",
   "language": "JavaScript",
   "stars": 571,
-  "last_commit": "2026-12-16"
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "yaojingang/GEORank",
@@ -956,8 +956,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 281,
-  "last_commit": "2026-12-21"
+  "stars": 284,
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "gbessoni/seobuild-onpage",
@@ -1031,8 +1031,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 235,
-  "last_commit": "2026-12-22"
+  "stars": 236,
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "mverab/eGEOagents",
@@ -1077,7 +1077,7 @@
   "license": "",
   "language": "TypeScript",
   "stars": 154,
-  "last_commit": "2026-12-17"
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "deepakness/google-ai-search-optimization",
@@ -1226,7 +1226,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 36,
+  "stars": 39,
   "last_commit": "2026-12-04"
  },
  {
@@ -1361,8 +1361,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 12,
-  "last_commit": "2026-12-15"
+  "stars": 11,
+  "last_commit": "2026-12-22"
  },
  {
   "repo": "JohnWayneeee/free-seo-mcp",
@@ -1392,7 +1392,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 8,
-  "last_commit": "2026-12-09"
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "HasData/python-for-seo",
