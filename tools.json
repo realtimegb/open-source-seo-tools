@@ -11,8 +11,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 223195,
-  "last_commit": "2026-12-22"
+  "stars": 223518,
+  "last_commit": "2026-12-24"
  },
  {
   "repo": "scrapy/scrapy",
@@ -26,7 +26,7 @@
   "self_host": false,
   "license": "BSD-3-Clause",
   "language": "Python",
-  "stars": 65997,
+  "stars": 65999,
   "last_commit": "2026-12-22"
  },
  {
@@ -41,7 +41,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 36632,
+  "stars": 36717,
   "last_commit": "2026-12-23"
  },
  {
@@ -56,23 +56,8 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 31416,
-  "last_commit": "2026-12-23"
- },
- {
-  "repo": "assafelovic/gpt-researcher",
-  "url": "https://github.com/assafelovic/gpt-researcher",
-  "page": "https://search.tools/tools/gpt-researcher/",
-  "category": "Keywords & SERP data",
-  "summary": "An autonomous agent that researches a task on the web or in local documents and writes detailed reports with citations. Planner and execution agents split the task into research questions, and it works with any LLM provider.",
-  "best_for": "Teams producing cited research reports",
-  "data": "unknown",
-  "install": null,
-  "self_host": true,
-  "license": "Apache-2.0",
-  "language": "Python",
-  "stars": 31293,
-  "last_commit": "2026-12-19"
+  "stars": 31427,
+  "last_commit": "2026-12-24"
  },
  {
   "repo": "every-app/open-seo",
@@ -86,8 +71,23 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 31196,
+  "stars": 31310,
   "last_commit": "2026-12-21"
+ },
+ {
+  "repo": "assafelovic/gpt-researcher",
+  "url": "https://github.com/assafelovic/gpt-researcher",
+  "page": "https://search.tools/tools/gpt-researcher/",
+  "category": "Keywords & SERP data",
+  "summary": "An autonomous agent that researches a task on the web or in local documents and writes detailed reports with citations. Planner and execution agents split the task into research questions, and it works with any LLM provider.",
+  "best_for": "Teams producing cited research reports",
+  "data": "unknown",
+  "install": null,
+  "self_host": true,
+  "license": "Apache-2.0",
+  "language": "Python",
+  "stars": 31309,
+  "last_commit": "2026-12-19"
  },
  {
   "repo": "plausible/analytics",
@@ -101,7 +101,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "Elixir",
-  "stars": 30217,
+  "stars": 30218,
   "last_commit": "2026-12-23"
  },
  {
@@ -116,8 +116,8 @@
   "self_host": true,
   "license": "GPL-3.0",
   "language": "PHP",
-  "stars": 22113,
-  "last_commit": "2026-12-23"
+  "stars": 22115,
+  "last_commit": "2026-12-24"
  },
  {
   "repo": "allinurl/goaccess",
@@ -131,7 +131,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "C",
-  "stars": 21228,
+  "stars": 21232,
   "last_commit": "2026-12-19"
  },
  {
@@ -146,7 +146,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Java",
-  "stars": 14183,
+  "stars": 14187,
   "last_commit": "2026-12-23"
  },
  {
@@ -161,7 +161,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 13101,
+  "stars": 13121,
   "last_commit": "2026-12-03"
  },
  {
@@ -176,8 +176,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 12450,
-  "last_commit": "2026-12-22"
+  "stars": 12456,
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "garmeeh/next-seo",
@@ -191,7 +191,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 8548,
+  "stars": 8550,
   "last_commit": "2026-07-29"
  },
  {
@@ -221,7 +221,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 7698,
+  "stars": 7697,
   "last_commit": "2026-10-23"
  },
  {
@@ -236,7 +236,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 7197,
+  "stars": 7198,
   "last_commit": "2026-12-22"
  },
  {
@@ -251,8 +251,8 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Bikeshed",
-  "stars": 5187,
-  "last_commit": "2026-12-23"
+  "stars": 5191,
+  "last_commit": "2026-12-24"
  },
  {
   "repo": "nowork-studio/notfair-plugin",
@@ -266,7 +266,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 4433,
+  "stars": 4437,
   "last_commit": "2026-12-14"
  },
  {
@@ -281,8 +281,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "PHP",
-  "stars": 4343,
-  "last_commit": "2026-12-23"
+  "stars": 4362,
+  "last_commit": "2026-12-24"
  },
  {
   "repo": "iamvishnusankar/next-sitemap",
@@ -296,7 +296,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 3752,
+  "stars": 3753,
   "last_commit": "2026-05-13"
  },
  {
@@ -341,7 +341,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "Jupyter Notebook",
-  "stars": 2749,
+  "stars": 2750,
   "last_commit": "2026-12-21"
  },
  {
@@ -356,7 +356,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 2675,
+  "stars": 2685,
   "last_commit": "2026-12-15"
  },
  {
@@ -371,7 +371,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "PHP",
-  "stars": 2620,
+  "stars": 2622,
   "last_commit": "2026-12-18"
  },
  {
@@ -386,7 +386,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 2230,
+  "stars": 2231,
   "last_commit": "2026-10-30"
  },
  {
@@ -402,7 +402,7 @@
   "license": "NOASSERTION",
   "language": "JavaScript",
   "stars": 2037,
-  "last_commit": "2026-12-22"
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "wespreadjam/openaeo",
@@ -416,7 +416,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1874,
+  "stars": 1896,
   "last_commit": "2026-12-01"
  },
  {
@@ -446,7 +446,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Go",
-  "stars": 1698,
+  "stars": 1701,
   "last_commit": "2026-11-25"
  },
  {
@@ -461,8 +461,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1537,
-  "last_commit": "2026-12-21"
+  "stars": 1539,
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "eliasdabbas/advertools",
@@ -476,7 +476,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1515,
+  "stars": 1517,
   "last_commit": "2026-06-30"
  },
  {
@@ -491,7 +491,7 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Python",
-  "stars": 1504,
+  "stars": 1505,
   "last_commit": "2026-11-21"
  },
  {
@@ -506,7 +506,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1464,
+  "stars": 1465,
   "last_commit": "2026-12-16"
  },
  {
@@ -521,7 +521,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Astro",
-  "stars": 1429,
+  "stars": 1430,
   "last_commit": "2026-08-28"
  },
  {
@@ -536,7 +536,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "HTML",
-  "stars": 1390,
+  "stars": 1392,
   "last_commit": "2026-10-11"
  },
  {
@@ -566,23 +566,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1284,
+  "stars": 1289,
   "last_commit": "2026-12-20"
- },
- {
-  "repo": "PhialsBasement/LibreCrawl",
-  "url": "https://github.com/PhialsBasement/LibreCrawl",
-  "page": "https://search.tools/tools/librecrawl/",
-  "category": "Crawlers & site audits",
-  "summary": "A web-based, multi-tenant crawler for SEO analysis and website auditing, offered as a free alternative to Screaming Frog. You run it yourself to crawl sites, analyze links, extract SEO data and export results, and you can extend it with plugins and an API.",
-  "best_for": "Agencies replacing paid crawler licenses",
-  "data": "free",
-  "install": null,
-  "self_host": true,
-  "license": "MIT",
-  "language": "Python",
-  "stars": 1183,
-  "last_commit": "2026-12-05"
  },
  {
   "repo": "Bhanunamikaze/Agentic-SEO-Skill",
@@ -596,8 +581,23 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1183,
+  "stars": 1196,
   "last_commit": "2026-10-14"
+ },
+ {
+  "repo": "PhialsBasement/LibreCrawl",
+  "url": "https://github.com/PhialsBasement/LibreCrawl",
+  "page": "https://search.tools/tools/librecrawl/",
+  "category": "Crawlers & site audits",
+  "summary": "A web-based, multi-tenant crawler for SEO analysis and website auditing, offered as a free alternative to Screaming Frog. You run it yourself to crawl sites, analyze links, extract SEO data and export results, and you can extend it with plugins and an API.",
+  "best_for": "Agencies replacing paid crawler licenses",
+  "data": "free",
+  "install": null,
+  "self_host": true,
+  "license": "MIT",
+  "language": "Python",
+  "stars": 1188,
+  "last_commit": "2026-12-05"
  },
  {
   "repo": "SelmiAbderrahim/rankme.fast",
@@ -611,7 +611,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 1115,
+  "stars": 1128,
   "last_commit": "2026-10-28"
  },
  {
@@ -626,7 +626,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1049,
+  "stars": 1050,
   "last_commit": "2026-12-15"
  },
  {
@@ -672,7 +672,7 @@
   "license": "MIT",
   "language": "Python",
   "stars": 971,
-  "last_commit": "2026-12-15"
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "elmohq/elmo",
@@ -686,8 +686,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 946,
-  "last_commit": "2026-12-23"
+  "stars": 951,
+  "last_commit": "2026-12-24"
  },
  {
   "repo": "thedaviddias/llms-txt-hub",
@@ -702,7 +702,7 @@
   "license": "NOASSERTION",
   "language": "TypeScript",
   "stars": 939,
-  "last_commit": "2026-12-23"
+  "last_commit": "2026-12-24"
  },
  {
   "repo": "StJudeWasHere/seonaut",
@@ -746,7 +746,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 855,
+  "stars": 857,
   "last_commit": "2026-08-10"
  },
  {
@@ -791,8 +791,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 752,
-  "last_commit": "2026-12-22"
+  "stars": 753,
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "umutxyp/Seo-Promt-Master",
@@ -806,7 +806,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 611,
+  "stars": 613,
   "last_commit": "2026-12-16"
  },
  {
@@ -822,7 +822,7 @@
   "license": "AGPL-3.0",
   "language": "TypeScript",
   "stars": 608,
-  "last_commit": "2026-12-21"
+  "last_commit": "2026-12-24"
  },
  {
   "repo": "artiebits/svelte-seo",
@@ -836,7 +836,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 571,
+  "stars": 572,
   "last_commit": "2026-12-23"
  },
  {
@@ -851,7 +851,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 565,
+  "stars": 567,
   "last_commit": "2026-11-11"
  },
  {
@@ -957,7 +957,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 284,
-  "last_commit": "2026-12-23"
+  "last_commit": "2026-12-24"
  },
  {
   "repo": "gbessoni/seobuild-onpage",
@@ -1016,7 +1016,7 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Python",
-  "stars": 242,
+  "stars": 243,
   "last_commit": "2026-12-21"
  },
  {
@@ -1032,7 +1032,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 236,
-  "last_commit": "2026-12-23"
+  "last_commit": "2026-12-24"
  },
  {
   "repo": "mverab/eGEOagents",
@@ -1047,7 +1047,7 @@
   "license": "MIT",
   "language": "Python",
   "stars": 224,
-  "last_commit": "2026-12-21"
+  "last_commit": "2026-12-24"
  },
  {
   "repo": "serpapi/clauneck",
@@ -1077,7 +1077,7 @@
   "license": "",
   "language": "TypeScript",
   "stars": 154,
-  "last_commit": "2026-12-23"
+  "last_commit": "2026-12-24"
  },
  {
   "repo": "deepakness/google-ai-search-optimization",
@@ -1151,7 +1151,7 @@
   "self_host": true,
   "license": "GPL-3.0",
   "language": "Go",
-  "stars": 113,
+  "stars": 112,
   "last_commit": "2026-07-23"
  },
  {
@@ -1196,7 +1196,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Vue",
-  "stars": 60,
+  "stars": 61,
   "last_commit": "2025-10-10"
  },
  {
@@ -1226,7 +1226,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 39,
+  "stars": 46,
   "last_commit": "2026-12-04"
  },
  {
@@ -1242,7 +1242,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 36,
-  "last_commit": "2026-12-21"
+  "last_commit": "2026-12-23"
  },
  {
   "repo": "jakezward/seo-audit-skill",
@@ -1497,7 +1497,7 @@
   "license": "Apache-2.0",
   "language": "TypeScript",
   "stars": 4,
-  "last_commit": "2026-12-16"
+  "last_commit": "2026-12-24"
  },
  {
   "repo": "Stackwise-digital/seo-mcp",
