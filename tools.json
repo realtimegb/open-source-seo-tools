@@ -11,8 +11,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 223947,
-  "last_commit": "2026-12-25"
+  "stars": 224063,
+  "last_commit": "2026-12-26"
  },
  {
   "repo": "scrapy/scrapy",
@@ -26,7 +26,7 @@
   "self_host": false,
   "license": "BSD-3-Clause",
   "language": "Python",
-  "stars": 66024,
+  "stars": 66028,
   "last_commit": "2026-12-22"
  },
  {
@@ -41,22 +41,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 36862,
-  "last_commit": "2026-12-24"
- },
- {
-  "repo": "GoogleChrome/lighthouse",
-  "url": "https://github.com/GoogleChrome/lighthouse",
-  "page": "https://search.tools/tools/lighthouse/",
-  "category": "Crawlers & site audits",
-  "summary": "Analyzes web pages and web apps, collecting performance metrics and checking them against developer best practices. You can run it in Chrome DevTools, as a Chrome extension, from the Node CLI or as a Node module.",
-  "best_for": "Developers measuring page performance",
-  "data": "free",
-  "install": null,
-  "self_host": false,
-  "license": "Apache-2.0",
-  "language": "JavaScript",
-  "stars": 31436,
+  "stars": 36906,
   "last_commit": "2026-12-24"
  },
  {
@@ -71,7 +56,22 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 31422,
+  "stars": 31451,
+  "last_commit": "2026-12-24"
+ },
+ {
+  "repo": "GoogleChrome/lighthouse",
+  "url": "https://github.com/GoogleChrome/lighthouse",
+  "page": "https://search.tools/tools/lighthouse/",
+  "category": "Crawlers & site audits",
+  "summary": "Analyzes web pages and web apps, collecting performance metrics and checking them against developer best practices. You can run it in Chrome DevTools, as a Chrome extension, from the Node CLI or as a Node module.",
+  "best_for": "Developers measuring page performance",
+  "data": "free",
+  "install": null,
+  "self_host": false,
+  "license": "Apache-2.0",
+  "language": "JavaScript",
+  "stars": 31437,
   "last_commit": "2026-12-24"
  },
  {
@@ -86,7 +86,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 31332,
+  "stars": 31341,
   "last_commit": "2026-12-19"
  },
  {
@@ -101,7 +101,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "Elixir",
-  "stars": 30222,
+  "stars": 30226,
   "last_commit": "2026-12-25"
  },
  {
@@ -116,7 +116,7 @@
   "self_host": true,
   "license": "GPL-3.0",
   "language": "PHP",
-  "stars": 22124,
+  "stars": 22125,
   "last_commit": "2026-12-24"
  },
  {
@@ -131,8 +131,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "C",
-  "stars": 21236,
-  "last_commit": "2026-12-25"
+  "stars": 21237,
+  "last_commit": "2026-12-26"
  },
  {
   "repo": "opensearch-project/OpenSearch",
@@ -161,7 +161,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 13155,
+  "stars": 13160,
   "last_commit": "2026-12-03"
  },
  {
@@ -176,7 +176,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 12483,
+  "stars": 12496,
   "last_commit": "2026-12-25"
  },
  {
@@ -191,7 +191,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 8551,
+  "stars": 8552,
   "last_commit": "2026-07-29"
  },
  {
@@ -221,7 +221,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 7701,
+  "stars": 7703,
   "last_commit": "2026-10-23"
  },
  {
@@ -236,7 +236,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 7200,
+  "stars": 7201,
   "last_commit": "2026-12-22"
  },
  {
@@ -251,7 +251,7 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Bikeshed",
-  "stars": 5195,
+  "stars": 5198,
   "last_commit": "2026-12-24"
  },
  {
@@ -266,7 +266,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 4446,
+  "stars": 4449,
   "last_commit": "2026-12-24"
  },
  {
@@ -281,7 +281,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "PHP",
-  "stars": 4374,
+  "stars": 4375,
   "last_commit": "2026-12-25"
  },
  {
@@ -311,7 +311,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 2996,
+  "stars": 2997,
   "last_commit": "2026-09-01"
  },
  {
@@ -341,7 +341,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "Jupyter Notebook",
-  "stars": 2753,
+  "stars": 2754,
   "last_commit": "2026-12-21"
  },
  {
@@ -356,7 +356,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 2700,
+  "stars": 2703,
   "last_commit": "2026-12-15"
  },
  {
@@ -401,7 +401,7 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "JavaScript",
-  "stars": 2038,
+  "stars": 2039,
   "last_commit": "2026-12-25"
  },
  {
@@ -416,7 +416,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1922,
+  "stars": 1926,
   "last_commit": "2026-12-01"
  },
  {
@@ -461,7 +461,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1543,
+  "stars": 1544,
   "last_commit": "2026-12-23"
  },
  {
@@ -476,7 +476,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1517,
+  "stars": 1518,
   "last_commit": "2026-06-30"
  },
  {
@@ -552,7 +552,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 1303,
-  "last_commit": "2026-12-25"
+  "last_commit": "2026-12-26"
  },
  {
   "repo": "seo-skills/seo-audit-skill",
@@ -566,7 +566,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1295,
+  "stars": 1297,
   "last_commit": "2026-12-25"
  },
  {
@@ -581,7 +581,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1199,
+  "stars": 1200,
   "last_commit": "2026-10-14"
  },
  {
@@ -611,7 +611,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 1138,
+  "stars": 1144,
   "last_commit": "2026-10-28"
  },
  {
@@ -626,7 +626,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1051,
+  "stars": 1052,
   "last_commit": "2026-12-15"
  },
  {
@@ -686,7 +686,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 955,
+  "stars": 957,
   "last_commit": "2026-12-25"
  },
  {
@@ -702,7 +702,7 @@
   "license": "NOASSERTION",
   "language": "TypeScript",
   "stars": 939,
-  "last_commit": "2026-12-25"
+  "last_commit": "2026-12-26"
  },
  {
   "repo": "StJudeWasHere/seonaut",
@@ -746,7 +746,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 860,
+  "stars": 861,
   "last_commit": "2026-08-10"
  },
  {
@@ -791,7 +791,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 758,
+  "stars": 759,
   "last_commit": "2026-12-25"
  },
  {
@@ -806,7 +806,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 613,
+  "stars": 614,
   "last_commit": "2026-12-16"
  },
  {
@@ -821,7 +821,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 609,
+  "stars": 610,
   "last_commit": "2026-12-24"
  },
  {
@@ -957,7 +957,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 285,
-  "last_commit": "2026-12-25"
+  "last_commit": "2026-12-26"
  },
  {
   "repo": "gbessoni/seobuild-onpage",
@@ -1017,7 +1017,7 @@
   "license": "NOASSERTION",
   "language": "Python",
   "stars": 243,
-  "last_commit": "2026-12-21"
+  "last_commit": "2026-12-25"
  },
  {
   "repo": "Canonry/canonry",
@@ -1032,7 +1032,7 @@
   "license": "MIT",
   "language": "TypeScript",
   "stars": 236,
-  "last_commit": "2026-12-25"
+  "last_commit": "2026-12-26"
  },
  {
   "repo": "mverab/eGEOagents",
@@ -1602,6 +1602,6 @@
   "license": "MIT",
   "language": "Python",
   "stars": 0,
-  "last_commit": "2026-12-25"
+  "last_commit": "2026-12-26"
  }
 ]
