@@ -11,8 +11,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 225118,
-  "last_commit": "2026-12-28"
+  "stars": 225609,
+  "last_commit": "2026-12-30"
  },
  {
   "repo": "scrapy/scrapy",
@@ -26,7 +26,7 @@
   "self_host": false,
   "license": "BSD-3-Clause",
   "language": "Python",
-  "stars": 66062,
+  "stars": 66068,
   "last_commit": "2026-12-28"
  },
  {
@@ -41,7 +41,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 37185,
+  "stars": 37275,
   "last_commit": "2026-12-28"
  },
  {
@@ -56,8 +56,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 31684,
-  "last_commit": "2026-12-28"
+  "stars": 31760,
+  "last_commit": "2026-12-29"
  },
  {
   "repo": "GoogleChrome/lighthouse",
@@ -71,8 +71,8 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 31454,
-  "last_commit": "2026-12-29"
+  "stars": 31463,
+  "last_commit": "2026-12-30"
  },
  {
   "repo": "assafelovic/gpt-researcher",
@@ -86,7 +86,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 31388,
+  "stars": 31393,
   "last_commit": "2026-12-27"
  },
  {
@@ -101,8 +101,8 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "Elixir",
-  "stars": 30259,
-  "last_commit": "2026-12-29"
+  "stars": 30263,
+  "last_commit": "2026-12-30"
  },
  {
   "repo": "matomo-org/matomo",
@@ -116,8 +116,8 @@
   "self_host": true,
   "license": "GPL-3.0",
   "language": "PHP",
-  "stars": 22136,
-  "last_commit": "2026-12-28"
+  "stars": 22141,
+  "last_commit": "2026-12-30"
  },
  {
   "repo": "allinurl/goaccess",
@@ -131,8 +131,8 @@
   "self_host": true,
   "license": "MIT",
   "language": "C",
-  "stars": 21248,
-  "last_commit": "2026-12-28"
+  "stars": 21250,
+  "last_commit": "2026-12-29"
  },
  {
   "repo": "opensearch-project/OpenSearch",
@@ -146,7 +146,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Java",
-  "stars": 14198,
+  "stars": 14203,
   "last_commit": "2026-12-29"
  },
  {
@@ -161,7 +161,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Shell",
-  "stars": 13190,
+  "stars": 13210,
   "last_commit": "2026-12-03"
  },
  {
@@ -176,8 +176,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 12569,
-  "last_commit": "2026-12-28"
+  "stars": 12597,
+  "last_commit": "2026-12-29"
  },
  {
   "repo": "garmeeh/next-seo",
@@ -191,7 +191,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 8552,
+  "stars": 8555,
   "last_commit": "2026-07-29"
  },
  {
@@ -206,7 +206,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 7721,
+  "stars": 7722,
   "last_commit": "2024-10-10"
  },
  {
@@ -221,7 +221,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 7709,
+  "stars": 7712,
   "last_commit": "2026-10-23"
  },
  {
@@ -236,7 +236,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "JavaScript",
-  "stars": 7207,
+  "stars": 7210,
   "last_commit": "2026-12-22"
  },
  {
@@ -251,8 +251,8 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "Bikeshed",
-  "stars": 5205,
-  "last_commit": "2026-12-24"
+  "stars": 5207,
+  "last_commit": "2026-12-29"
  },
  {
   "repo": "nowork-studio/notfair-plugin",
@@ -267,7 +267,7 @@
   "license": "MIT",
   "language": "",
   "stars": 4461,
-  "last_commit": "2026-12-28"
+  "last_commit": "2026-12-29"
  },
  {
   "repo": "yaojingang/GEOFlow",
@@ -281,7 +281,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "PHP",
-  "stars": 4392,
+  "stars": 4395,
   "last_commit": "2026-12-25"
  },
  {
@@ -311,7 +311,7 @@
   "self_host": true,
   "license": "Apache-2.0",
   "language": "Python",
-  "stars": 3002,
+  "stars": 3003,
   "last_commit": "2026-09-01"
  },
  {
@@ -327,7 +327,7 @@
   "license": "MIT",
   "language": "Ruby",
   "stars": 2806,
-  "last_commit": "2026-12-28"
+  "last_commit": "2026-12-29"
  },
  {
   "repo": "AnswerDotAI/llms-txt",
@@ -341,7 +341,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "Jupyter Notebook",
-  "stars": 2756,
+  "stars": 2759,
   "last_commit": "2026-12-21"
  },
  {
@@ -356,7 +356,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "",
-  "stars": 2727,
+  "stars": 2737,
   "last_commit": "2026-12-15"
  },
  {
@@ -401,8 +401,8 @@
   "self_host": false,
   "license": "NOASSERTION",
   "language": "JavaScript",
-  "stars": 2042,
-  "last_commit": "2026-12-28"
+  "stars": 2043,
+  "last_commit": "2026-12-29"
  },
  {
   "repo": "wespreadjam/openaeo",
@@ -416,7 +416,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1951,
+  "stars": 1959,
   "last_commit": "2026-12-01"
  },
  {
@@ -431,7 +431,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Ruby",
-  "stars": 1733,
+  "stars": 1732,
   "last_commit": "2026-09-29"
  },
  {
@@ -461,8 +461,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1550,
-  "last_commit": "2026-12-28"
+  "stars": 1552,
+  "last_commit": "2026-12-29"
  },
  {
   "repo": "eliasdabbas/advertools",
@@ -506,7 +506,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1464,
+  "stars": 1465,
   "last_commit": "2026-12-29"
  },
  {
@@ -521,7 +521,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Astro",
-  "stars": 1429,
+  "stars": 1430,
   "last_commit": "2026-08-28"
  },
  {
@@ -536,7 +536,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "HTML",
-  "stars": 1397,
+  "stars": 1399,
   "last_commit": "2026-10-11"
  },
  {
@@ -551,7 +551,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 1308,
+  "stars": 1311,
   "last_commit": "2026-12-25"
  },
  {
@@ -570,21 +570,6 @@
   "last_commit": "2026-12-29"
  },
  {
-  "repo": "PhialsBasement/LibreCrawl",
-  "url": "https://github.com/PhialsBasement/LibreCrawl",
-  "page": "https://search.tools/tools/librecrawl/",
-  "category": "Crawlers & site audits",
-  "summary": "A web-based, multi-tenant crawler for SEO analysis and website auditing, offered as a free alternative to Screaming Frog. You run it yourself to crawl sites, analyze links, extract SEO data and export results, and you can extend it with plugins and an API.",
-  "best_for": "Agencies replacing paid crawler licenses",
-  "data": "free",
-  "install": null,
-  "self_host": true,
-  "license": "MIT",
-  "language": "Python",
-  "stars": 1205,
-  "last_commit": "2026-12-05"
- },
- {
   "repo": "Bhanunamikaze/Agentic-SEO-Skill",
   "url": "https://github.com/Bhanunamikaze/Agentic-SEO-Skill",
   "page": "https://search.tools/tools/agentic-seo-skill/",
@@ -596,8 +581,23 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 1205,
+  "stars": 1208,
   "last_commit": "2026-10-14"
+ },
+ {
+  "repo": "PhialsBasement/LibreCrawl",
+  "url": "https://github.com/PhialsBasement/LibreCrawl",
+  "page": "https://search.tools/tools/librecrawl/",
+  "category": "Crawlers & site audits",
+  "summary": "A web-based, multi-tenant crawler for SEO analysis and website auditing, offered as a free alternative to Screaming Frog. You run it yourself to crawl sites, analyze links, extract SEO data and export results, and you can extend it with plugins and an API.",
+  "best_for": "Agencies replacing paid crawler licenses",
+  "data": "free",
+  "install": null,
+  "self_host": true,
+  "license": "MIT",
+  "language": "Python",
+  "stars": 1206,
+  "last_commit": "2026-12-05"
  },
  {
   "repo": "SelmiAbderrahim/rankme.fast",
@@ -611,7 +611,7 @@
   "self_host": true,
   "license": "AGPL-3.0",
   "language": "TypeScript",
-  "stars": 1168,
+  "stars": 1185,
   "last_commit": "2026-10-28"
  },
  {
@@ -645,6 +645,21 @@
   "last_commit": "2026-12-16"
  },
  {
+  "repo": "elmohq/elmo",
+  "url": "https://github.com/elmohq/elmo",
+  "page": "https://search.tools/tools/elmo/",
+  "category": "AI search & GEO",
+  "summary": "Tracks how AI answer engines such as ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews mention, cite and describe your brand. You self-host it to benchmark competitors and find citation gaps, or use the paid hosted version.",
+  "best_for": "Brands monitoring AI search visibility",
+  "data": "unknown",
+  "install": null,
+  "self_host": true,
+  "license": "MIT",
+  "language": "TypeScript",
+  "stars": 982,
+  "last_commit": "2026-12-30"
+ },
+ {
   "repo": "jekyll/jekyll-sitemap",
   "url": "https://github.com/jekyll/jekyll-sitemap",
   "page": "https://search.tools/tools/jekyll-sitemap/",
@@ -656,7 +671,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Ruby",
-  "stars": 981,
+  "stars": 980,
   "last_commit": "2024-08-08"
  },
  {
@@ -671,23 +686,8 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 975,
+  "stars": 978,
   "last_commit": "2026-12-23"
- },
- {
-  "repo": "elmohq/elmo",
-  "url": "https://github.com/elmohq/elmo",
-  "page": "https://search.tools/tools/elmo/",
-  "category": "AI search & GEO",
-  "summary": "Tracks how AI answer engines such as ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews mention, cite and describe your brand. You self-host it to benchmark competitors and find citation gaps, or use the paid hosted version.",
-  "best_for": "Brands monitoring AI search visibility",
-  "data": "unknown",
-  "install": null,
-  "self_host": true,
-  "license": "MIT",
-  "language": "TypeScript",
-  "stars": 974,
-  "last_commit": "2026-12-29"
  },
  {
   "repo": "thedaviddias/llms-txt-hub",
@@ -702,7 +702,7 @@
   "license": "NOASSERTION",
   "language": "MDX",
   "stars": 946,
-  "last_commit": "2026-12-29"
+  "last_commit": "2026-12-30"
  },
  {
   "repo": "StJudeWasHere/seonaut",
@@ -716,7 +716,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Go",
-  "stars": 901,
+  "stars": 902,
   "last_commit": "2026-10-08"
  },
  {
@@ -731,7 +731,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "PHP",
-  "stars": 872,
+  "stars": 873,
   "last_commit": "2026-10-05"
  },
  {
@@ -746,7 +746,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "Python",
-  "stars": 861,
+  "stars": 864,
   "last_commit": "2026-08-10"
  },
  {
@@ -806,7 +806,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 618,
+  "stars": 619,
   "last_commit": "2026-12-27"
  },
  {
@@ -825,6 +825,21 @@
   "last_commit": "2026-12-28"
  },
  {
+  "repo": "yaojingang/GEORank",
+  "url": "https://github.com/yaojingang/GEORank",
+  "page": "https://search.tools/tools/georank/",
+  "category": "AI search & GEO",
+  "summary": "Self-hosted GEO workbench with site diagnosis, AI Q&A, 30/60/90-day action plans, keyword expansion and generators for JSON-LD and llms.txt. Built on FastAPI and Next.js, it is deployed on your own server with your own database and model API keys, and can be extended for client work.",
+  "best_for": "Teams building an in-house GEO toolkit",
+  "data": "unknown",
+  "install": null,
+  "self_host": true,
+  "license": "Apache-2.0",
+  "language": "Python",
+  "stars": 572,
+  "last_commit": "2026-11-11"
+ },
+ {
   "repo": "artiebits/svelte-seo",
   "url": "https://github.com/artiebits/svelte-seo",
   "page": "https://search.tools/tools/svelte-seo/",
@@ -838,21 +853,6 @@
   "language": "JavaScript",
   "stars": 572,
   "last_commit": "2026-12-23"
- },
- {
-  "repo": "yaojingang/GEORank",
-  "url": "https://github.com/yaojingang/GEORank",
-  "page": "https://search.tools/tools/georank/",
-  "category": "AI search & GEO",
-  "summary": "Self-hosted GEO workbench with site diagnosis, AI Q&A, 30/60/90-day action plans, keyword expansion and generators for JSON-LD and llms.txt. Built on FastAPI and Next.js, it is deployed on your own server with your own database and model API keys, and can be extended for client work.",
-  "best_for": "Teams building an in-house GEO toolkit",
-  "data": "unknown",
-  "install": null,
-  "self_host": true,
-  "license": "Apache-2.0",
-  "language": "Python",
-  "stars": 570,
-  "last_commit": "2026-11-11"
  },
  {
   "repo": "sybrew/the-seo-framework",
@@ -926,7 +926,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "JavaScript",
-  "stars": 367,
+  "stars": 368,
   "last_commit": "2026-04-12"
  },
  {
@@ -986,7 +986,7 @@
   "self_host": false,
   "license": "Apache-2.0",
   "language": "",
-  "stars": 270,
+  "stars": 271,
   "last_commit": "2026-09-04"
  },
  {
@@ -1031,7 +1031,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 237,
+  "stars": 239,
   "last_commit": "2026-12-29"
  },
  {
@@ -1046,7 +1046,7 @@
   "self_host": false,
   "license": "MIT",
   "language": "Python",
-  "stars": 224,
+  "stars": 225,
   "last_commit": "2026-12-25"
  },
  {
@@ -1077,7 +1077,7 @@
   "license": "",
   "language": "TypeScript",
   "stars": 154,
-  "last_commit": "2026-12-27"
+  "last_commit": "2026-12-30"
  },
  {
   "repo": "deepakness/google-ai-search-optimization",
@@ -1151,7 +1151,7 @@
   "self_host": true,
   "license": "GPL-3.0",
   "language": "Go",
-  "stars": 114,
+  "stars": 116,
   "last_commit": "2026-07-23"
  },
  {
@@ -1200,6 +1200,21 @@
   "last_commit": "2025-10-10"
  },
  {
+  "repo": "RomeoSEO/seo-skills",
+  "url": "https://github.com/RomeoSEO/seo-skills",
+  "page": "https://search.tools/tools/romeoseo-seo-skills/",
+  "category": "Agent skills",
+  "summary": "A set of free Markdown skills that teach AI agents SEO, AEO, GEO, and parasite SEO tasks such as site audits, keyword research, briefs, and schema fixes. An install script places them in Claude Code, Codex, or other agent skill folders, and DataForSEO is optional for AI visibility tracking.",
+  "best_for": "Solo SEOs using Claude Code or Codex",
+  "data": "free",
+  "install": "git clone --depth 1 https://github.com/RomeoSEO/seo-skills.git && bash seo-skills/install.sh",
+  "self_host": false,
+  "license": "MIT",
+  "language": "Shell",
+  "stars": 53,
+  "last_commit": "2026-12-04"
+ },
+ {
   "repo": "serpapi/serptrail",
   "url": "https://github.com/serpapi/serptrail",
   "page": "https://search.tools/tools/serptrail/",
@@ -1215,21 +1230,6 @@
   "last_commit": "2026-09-28"
  },
  {
-  "repo": "RomeoSEO/seo-skills",
-  "url": "https://github.com/RomeoSEO/seo-skills",
-  "page": "https://search.tools/tools/romeoseo-seo-skills/",
-  "category": "Agent skills",
-  "summary": "A set of free Markdown skills that teach AI agents SEO, AEO, GEO, and parasite SEO tasks such as site audits, keyword research, briefs, and schema fixes. An install script places them in Claude Code, Codex, or other agent skill folders, and DataForSEO is optional for AI visibility tracking.",
-  "best_for": "Solo SEOs using Claude Code or Codex",
-  "data": "free",
-  "install": "git clone --depth 1 https://github.com/RomeoSEO/seo-skills.git && bash seo-skills/install.sh",
-  "self_host": false,
-  "license": "MIT",
-  "language": "Shell",
-  "stars": 52,
-  "last_commit": "2026-12-04"
- },
- {
   "repo": "Akxan/google-seo-mcp",
   "url": "https://github.com/Akxan/google-seo-mcp",
   "page": "https://search.tools/tools/google-seo-mcp/",
@@ -1241,7 +1241,7 @@
   "self_host": true,
   "license": "MIT",
   "language": "TypeScript",
-  "stars": 36,
+  "stars": 37,
   "last_commit": "2026-12-23"
  },
  {
@@ -1335,6 +1335,21 @@
   "last_commit": "2026-05-04"
  },
  {
+  "repo": "JohnWayneeee/free-seo-mcp",
+  "url": "https://github.com/JohnWayneeee/free-seo-mcp",
+  "page": "https://search.tools/tools/free-seo-mcp/",
+  "category": "MCP servers",
+  "summary": "Keyword research MCP server that pulls autocomplete suggestions, Google Trends, Bing search volume, Reddit threads and competitor sitemaps without paid SEO tools. An agent can expand seed keywords, estimate monthly volumes against an anchor keyword, and sort results into high, mid and low tiers.",
+  "best_for": "Keyword research on a zero budget",
+  "data": "free",
+  "install": null,
+  "self_host": false,
+  "license": "MIT",
+  "language": "Python",
+  "stars": 14,
+  "last_commit": "2026-12-20"
+ },
+ {
   "repo": "federicodeponte/aeo-mentions-crawler",
   "url": "https://github.com/federicodeponte/aeo-mentions-crawler",
   "page": "https://search.tools/tools/aeo-mentions-crawler/",
@@ -1348,21 +1363,6 @@
   "language": "TypeScript",
   "stars": 13,
   "last_commit": "2026-03-18"
- },
- {
-  "repo": "JohnWayneeee/free-seo-mcp",
-  "url": "https://github.com/JohnWayneeee/free-seo-mcp",
-  "page": "https://search.tools/tools/free-seo-mcp/",
-  "category": "MCP servers",
-  "summary": "Keyword research MCP server that pulls autocomplete suggestions, Google Trends, Bing search volume, Reddit threads and competitor sitemaps without paid SEO tools. An agent can expand seed keywords, estimate monthly volumes against an anchor keyword, and sort results into high, mid and low tiers.",
-  "best_for": "Keyword research on a zero budget",
-  "data": "free",
-  "install": null,
-  "self_host": false,
-  "license": "MIT",
-  "language": "Python",
-  "stars": 13,
-  "last_commit": "2026-12-20"
  },
  {
   "repo": "AKzar1el/mcp-web-validator",
@@ -1407,7 +1407,7 @@
   "license": "",
   "language": "Python",
   "stars": 8,
-  "last_commit": "2026-12-28"
+  "last_commit": "2026-12-29"
  },
  {
   "repo": "abhij1306/CiteLadder",
@@ -1587,7 +1587,7 @@
   "license": "MIT",
   "language": "Python",
   "stars": 3,
-  "last_commit": "2026-12-27"
+  "last_commit": "2026-12-29"
  },
  {
   "repo": "ZaneLau/traclux-probe",
